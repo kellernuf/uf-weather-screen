@@ -92,15 +92,15 @@
         "timeZone": "America/New_York",
         "radarStation": "KJAX",
         "astronomicalData": {
-            "sunrise": "2026-12-11T07:14:22-05:00",
-            "sunset": "2026-12-11T17:31:08-05:00",
-            "transit": "2026-12-11T12:22:45-05:00",
-            "civilTwilightBegin": "2026-12-11T06:48:18-05:00",
-            "civilTwilightEnd": "2026-12-11T17:57:12-05:00",
-            "nauticalTwilightBegin": "2026-12-11T06:18:38-05:00",
-            "nauticalTwilightEnd": "2026-12-11T18:26:52-05:00",
-            "astronomicalTwilightBegin": "2026-12-11T05:49:33-05:00",
-            "astronomicalTwilightEnd": "2026-12-11T18:55:57-05:00"
+            "sunrise": "2026-12-12T07:15:02-05:00",
+            "sunset": "2026-12-12T17:31:23-05:00",
+            "transit": "2026-12-12T12:23:13-05:00",
+            "civilTwilightBegin": "2026-12-12T06:48:57-05:00",
+            "civilTwilightEnd": "2026-12-12T17:57:28-05:00",
+            "nauticalTwilightBegin": "2026-12-12T06:19:16-05:00",
+            "nauticalTwilightEnd": "2026-12-12T18:27:10-05:00",
+            "astronomicalTwilightBegin": "2026-12-12T05:50:10-05:00",
+            "astronomicalTwilightEnd": "2026-12-12T18:56:16-05:00"
         },
         "nwr": {
             "transmitter": "WXJ60",
