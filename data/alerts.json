@@ -10,14 +10,14 @@
     "type": "FeatureCollection",
     "features": [
         {
-            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6bd1c273bd764e1986c9fefa9deaa9117ab53cbe.002.1",
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74ee79b82115dbdbed7627ef91f7e9887fb00af6.001.1",
             "type": "Feature",
             "geometry": null,
             "properties": {
-                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6bd1c273bd764e1986c9fefa9deaa9117ab53cbe.002.1",
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74ee79b82115dbdbed7627ef91f7e9887fb00af6.001.1",
                 "@type": "wx:Alert",
-                "id": "urn:oid:2.49.0.1.840.0.6bd1c273bd764e1986c9fefa9deaa9117ab53cbe.002.1",
-                "areaDesc": "Suwannee; Baker; Inland Nassau; Union; Bradford; Gilchrist; Eastern Hamilton; Eastern Alachua; Western Hamilton; Western Clay; Western Alachua; Northern Columbia; Southeastern Columbia; Western Duval; Southwestern Columbia; Inland Glynn; Inland Camden",
+                "id": "urn:oid:2.49.0.1.840.0.74ee79b82115dbdbed7627ef91f7e9887fb00af6.001.1",
+                "areaDesc": "Suwannee; Baker; Inland Nassau; Union; Bradford; Gilchrist; Inland Flagler; Eastern Hamilton; Coastal Nassau; Coastal Duval; Eastern Clay; Eastern Alachua; Eastern Putnam; Coastal Flagler; Eastern Marion; Western Hamilton; Trout River; Western Clay; Northeast Coastal St. Johns; Western Alachua; Western Putnam; Central Marion; Northern Columbia; South Central Duval; Southeast Coastal St. Johns; Western Marion; Southeastern Columbia; Western Duval; Northern Inland St. Johns; Southwestern Columbia; Southern Inland St. Johns; Western St. Johns; Coffee; Jeff Davis; Bacon; Appling; Wayne; Atkinson; Pierce; Brantley; Inland Glynn; Coastal Glynn; Echols; Clinch; Inland Camden; Coastal Camden; Northern Ware; Northeastern Charlton; Southern Ware; Western Charlton",
                 "geocode": {
                     "SAME": [
                         "012121",
@@ -26,13 +26,29 @@
                         "012125",
                         "012007",
                         "012041",
+                        "012035",
                         "012047",
-                        "012001",
-                        "012019",
-                        "012023",
                         "012031",
+                        "012019",
+                        "012001",
+                        "012107",
+                        "012083",
+                        "012109",
+                        "012023",
+                        "013069",
+                        "013161",
+                        "013005",
+                        "013001",
+                        "013305",
+                        "013003",
+                        "013229",
+                        "013025",
                         "013127",
-                        "013039"
+                        "013101",
+                        "013065",
+                        "013039",
+                        "013299",
+                        "013049"
                     ],
                     "UGC": [
                         "FLZ021",
@@ -41,17 +57,50 @@
                         "FLZ030",
                         "FLZ031",
                         "FLZ035",
+                        "FLZ038",
                         "FLZ120",
+                        "FLZ124",
+                        "FLZ125",
+                        "FLZ132",
                         "FLZ136",
+                        "FLZ137",
+                        "FLZ138",
+                        "FLZ140",
                         "FLZ220",
+                        "FLZ225",
                         "FLZ232",
+                        "FLZ233",
                         "FLZ236",
+                        "FLZ237",
+                        "FLZ240",
                         "FLZ322",
+                        "FLZ325",
+                        "FLZ333",
+                        "FLZ340",
                         "FLZ422",
                         "FLZ425",
+                        "FLZ433",
                         "FLZ522",
+                        "FLZ533",
+                        "FLZ633",
+                        "GAZ132",
+                        "GAZ133",
+                        "GAZ134",
+                        "GAZ135",
+                        "GAZ136",
+                        "GAZ149",
+                        "GAZ151",
+                        "GAZ152",
                         "GAZ153",
-                        "GAZ165"
+                        "GAZ154",
+                        "GAZ162",
+                        "GAZ163",
+                        "GAZ165",
+                        "GAZ166",
+                        "GAZ250",
+                        "GAZ264",
+                        "GAZ350",
+                        "GAZ364"
                     ]
                 },
                 "affectedZones": [
@@ -61,65 +110,94 @@
                     "https://api.weather.gov/zones/forecast/FLZ030",
                     "https://api.weather.gov/zones/forecast/FLZ031",
                     "https://api.weather.gov/zones/forecast/FLZ035",
+                    "https://api.weather.gov/zones/forecast/FLZ038",
                     "https://api.weather.gov/zones/forecast/FLZ120",
+                    "https://api.weather.gov/zones/forecast/FLZ124",
+                    "https://api.weather.gov/zones/forecast/FLZ125",
+                    "https://api.weather.gov/zones/forecast/FLZ132",
                     "https://api.weather.gov/zones/forecast/FLZ136",
+                    "https://api.weather.gov/zones/forecast/FLZ137",
+                    "https://api.weather.gov/zones/forecast/FLZ138",
+                    "https://api.weather.gov/zones/forecast/FLZ140",
                     "https://api.weather.gov/zones/forecast/FLZ220",
+                    "https://api.weather.gov/zones/forecast/FLZ225",
                     "https://api.weather.gov/zones/forecast/FLZ232",
+                    "https://api.weather.gov/zones/forecast/FLZ233",
                     "https://api.weather.gov/zones/forecast/FLZ236",
+                    "https://api.weather.gov/zones/forecast/FLZ237",
+                    "https://api.weather.gov/zones/forecast/FLZ240",
                     "https://api.weather.gov/zones/forecast/FLZ322",
+                    "https://api.weather.gov/zones/forecast/FLZ325",
+                    "https://api.weather.gov/zones/forecast/FLZ333",
+                    "https://api.weather.gov/zones/forecast/FLZ340",
                     "https://api.weather.gov/zones/forecast/FLZ422",
                     "https://api.weather.gov/zones/forecast/FLZ425",
+                    "https://api.weather.gov/zones/forecast/FLZ433",
                     "https://api.weather.gov/zones/forecast/FLZ522",
+                    "https://api.weather.gov/zones/forecast/FLZ533",
+                    "https://api.weather.gov/zones/forecast/FLZ633",
+                    "https://api.weather.gov/zones/forecast/GAZ132",
+                    "https://api.weather.gov/zones/forecast/GAZ133",
+                    "https://api.weather.gov/zones/forecast/GAZ134",
+                    "https://api.weather.gov/zones/forecast/GAZ135",
+                    "https://api.weather.gov/zones/forecast/GAZ136",
+                    "https://api.weather.gov/zones/forecast/GAZ149",
+                    "https://api.weather.gov/zones/forecast/GAZ151",
+                    "https://api.weather.gov/zones/forecast/GAZ152",
                     "https://api.weather.gov/zones/forecast/GAZ153",
-                    "https://api.weather.gov/zones/forecast/GAZ165"
+                    "https://api.weather.gov/zones/forecast/GAZ154",
+                    "https://api.weather.gov/zones/forecast/GAZ162",
+                    "https://api.weather.gov/zones/forecast/GAZ163",
+                    "https://api.weather.gov/zones/forecast/GAZ165",
+                    "https://api.weather.gov/zones/forecast/GAZ166",
+                    "https://api.weather.gov/zones/forecast/GAZ250",
+                    "https://api.weather.gov/zones/forecast/GAZ264",
+                    "https://api.weather.gov/zones/forecast/GAZ350",
+                    "https://api.weather.gov/zones/forecast/GAZ364"
                 ],
-                "references": [
-                    {
-                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d03fc8d7a1a0489f35c17f4f511229a68b3a4adb.001.1",
-                        "identifier": "urn:oid:2.49.0.1.840.0.d03fc8d7a1a0489f35c17f4f511229a68b3a4adb.001.1",
-                        "sender": "w-nws.webmaster@noaa.gov",
-                        "sent": "2026-12-11T00:17:00-05:00"
-                    }
-                ],
-                "sent": "2026-12-11T12:28:00-05:00",
-                "effective": "2026-12-11T12:28:00-05:00",
-                "onset": "2026-12-12T01:00:00-05:00",
-                "expires": "2026-12-12T09:00:00-05:00",
-                "ends": "2026-12-12T09:00:00-05:00",
+                "references": [],
+                "sent": "2026-12-12T21:35:00-05:00",
+                "effective": "2026-12-12T21:35:00-05:00",
+                "onset": "2026-12-13T18:00:00-05:00",
+                "expires": "2026-12-13T16:00:00-05:00",
+                "ends": "2026-12-15T06:00:00-05:00",
                 "status": "Actual",
-                "messageType": "Update",
+                "messageType": "Alert",
                 "category": "Met",
-                "severity": "Minor",
-                "certainty": "Likely",
-                "urgency": "Expected",
-                "event": "Frost Advisory",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
                 "sender": "w-nws.webmaster@noaa.gov",
                 "senderName": "NWS Jacksonville FL",
-                "headline": "Frost Advisory issued December 11 at 12:28PM EST until December 12 at 9:00AM EST by NWS Jacksonville FL",
-                "description": "* WHAT...Temperatures as low as 33 will result in frost formation.\n\n* WHERE...Portions of northeast and northern Florida and southeast\nGeorgia.\n\n* WHEN...From 1 AM to 9 AM EST Saturday.\n\n* IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive\noutdoor plants may be killed if left uncovered.",
-                "instruction": "Take steps now to protect tender plants from the cold.",
+                "headline": "Flood Watch issued December 12 at 9:35PM EST until December 15 at 6:00AM EST by NWS Jacksonville FL",
+                "description": "* WHAT...Flash flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of Florida, including the following areas, Baker,\nBradford, Central Marion, Coastal Duval, Coastal Flagler, Coastal\nNassau, Eastern Alachua, Eastern Clay, Eastern Hamilton, Eastern\nMarion, Eastern Putnam, Gilchrist, Inland Flagler, Inland Nassau,\nNortheast Coastal St. Johns, Northern Columbia, Northern Inland St.\nJohns, South Central Duval, Southeast Coastal St. Johns,\nSoutheastern Columbia, Southern Inland St. Johns, Southwestern\nColumbia, Suwannee, Trout River, Union, Western Alachua, Western\nClay, Western Duval, Western Hamilton, Western Marion, Western\nPutnam and Western St. Johns and southeast Georgia, including the\nfollowing areas, Appling, Atkinson, Bacon, Brantley, Clinch,\nCoastal Camden, Coastal Glynn, Coffee, Echols, Inland Camden,\nInland Glynn, Jeff Davis, Northeastern Charlton, Northern Ware,\nPierce, Southern Ware, Wayne and Western Charlton.\n\n* WHEN...From Sunday evening through late Monday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Extensive\nstreet flooding is expected.\n\n* ADDITIONAL DETAILS...\n- A warm frontal boundary will stall across the local area with\nseveral waves of heavy rainfall expected. Storm total rainfall\namounts of 3 to 6 inches are expected, with locally higher\namounts up to 9 inches.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
                 "response": "Prepare",
                 "note": null,
                 "parameters": {
                     "AWIPSidentifier": [
-                        "NPWJAX"
+                        "FFAJAX"
                     ],
                     "WMOidentifier": [
-                        "WWUS72 KJAX 111728"
+                        "WGUS62 KJAX 130235"
                     ],
                     "NWSheadline": [
-                        "FROST ADVISORY REMAINS IN EFFECT FROM 1 AM TO 9 AM EST SATURDAY"
+                        "FLOOD WATCH IN EFFECT FROM SUNDAY EVENING THROUGH LATE MONDAY NIGHT"
                     ],
                     "BLOCKCHANNEL": [
                         "EAS",
                         "NWEM",
                         "CMAS"
                     ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
                     "VTEC": [
-                        "/O.CON.KJAX.FR.Y.0013.261212T0600Z-261212T1400Z/"
+                        "/O.NEW.KJAX.FA.A.0008.261213T2300Z-261215T1100Z/"
                     ],
                     "eventEndingTime": [
-                        "2026-12-12T09:00:00-05:00"
+                        "2026-12-15T06:00:00-05:00"
                     ]
                 },
                 "scope": "Public",
@@ -128,15 +206,15 @@
                 "web": "http://www.weather.gov",
                 "eventCode": {
                     "SAME": [
-                        "NWS"
+                        "FFA"
                     ],
                     "NationalWeatherService": [
-                        "FRY"
+                        "FAA"
                     ]
                 }
             }
         }
     ],
     "title": "Current watches, warnings, and advisories for 29.6436 N, 82.3549 W",
-    "updated": "2026-12-12T10:53:37+00:00"
+    "updated": "2026-12-13T02:35:35+00:00"
 }
