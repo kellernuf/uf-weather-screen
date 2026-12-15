@@ -10,14 +10,14 @@
     "type": "FeatureCollection",
     "features": [
         {
-            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ed450a96728a592a24c034ce3ac68d57b549781.001.1",
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ce9b464d8aecbfdad4608aa35335d748e888b7c8.002.1",
             "type": "Feature",
             "geometry": null,
             "properties": {
-                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ed450a96728a592a24c034ce3ac68d57b549781.001.1",
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ce9b464d8aecbfdad4608aa35335d748e888b7c8.002.1",
                 "@type": "wx:Alert",
-                "id": "urn:oid:2.49.0.1.840.0.9ed450a96728a592a24c034ce3ac68d57b549781.001.1",
-                "areaDesc": "Suwannee; Baker; Inland Nassau; Union; Bradford; Gilchrist; Inland Flagler; Eastern Hamilton; Coastal Nassau; Coastal Duval; Eastern Clay; Eastern Alachua; Eastern Putnam; Coastal Flagler; Eastern Marion; Western Hamilton; Trout River; Western Clay; Northeast Coastal St. Johns; Western Alachua; Western Putnam; Central Marion; Northern Columbia; South Central Duval; Southeast Coastal St. Johns; Western Marion; Southeastern Columbia; Western Duval; Northern Inland St. Johns; Southwestern Columbia; Southern Inland St. Johns; Western St. Johns; Coffee; Jeff Davis; Bacon; Appling; Wayne; Atkinson; Pierce; Brantley; Inland Glynn; Coastal Glynn; Echols; Clinch; Inland Camden; Coastal Camden; Northern Ware; Northeastern Charlton; Southern Ware; Western Charlton",
+                "id": "urn:oid:2.49.0.1.840.0.ce9b464d8aecbfdad4608aa35335d748e888b7c8.002.1",
+                "areaDesc": "Suwannee; Baker; Inland Nassau; Union; Bradford; Gilchrist; Inland Flagler; Eastern Hamilton; Coastal Nassau; Coastal Duval; Eastern Clay; Eastern Alachua; Eastern Putnam; Coastal Flagler; Eastern Marion; Western Hamilton; Trout River; Western Clay; Northeast Coastal St. Johns; Western Alachua; Western Putnam; Central Marion; Northern Columbia; South Central Duval; Southeast Coastal St. Johns; Western Marion; Southeastern Columbia; Western Duval; Northern Inland St. Johns; Southwestern Columbia; Southern Inland St. Johns; Western St. Johns; Brantley; Inland Glynn; Coastal Glynn; Echols; Clinch; Inland Camden; Coastal Camden; Northern Ware; Northeastern Charlton; Southern Ware; Western Charlton",
                 "geocode": {
                     "SAME": [
                         "012121",
@@ -35,13 +35,6 @@
                         "012083",
                         "012109",
                         "012023",
-                        "013069",
-                        "013161",
-                        "013005",
-                        "013001",
-                        "013305",
-                        "013003",
-                        "013229",
                         "013025",
                         "013127",
                         "013101",
@@ -83,13 +76,6 @@
                         "FLZ522",
                         "FLZ533",
                         "FLZ633",
-                        "GAZ132",
-                        "GAZ133",
-                        "GAZ134",
-                        "GAZ135",
-                        "GAZ136",
-                        "GAZ149",
-                        "GAZ151",
                         "GAZ152",
                         "GAZ153",
                         "GAZ154",
@@ -136,13 +122,6 @@
                     "https://api.weather.gov/zones/forecast/FLZ522",
                     "https://api.weather.gov/zones/forecast/FLZ533",
                     "https://api.weather.gov/zones/forecast/FLZ633",
-                    "https://api.weather.gov/zones/forecast/GAZ132",
-                    "https://api.weather.gov/zones/forecast/GAZ133",
-                    "https://api.weather.gov/zones/forecast/GAZ134",
-                    "https://api.weather.gov/zones/forecast/GAZ135",
-                    "https://api.weather.gov/zones/forecast/GAZ136",
-                    "https://api.weather.gov/zones/forecast/GAZ149",
-                    "https://api.weather.gov/zones/forecast/GAZ151",
                     "https://api.weather.gov/zones/forecast/GAZ152",
                     "https://api.weather.gov/zones/forecast/GAZ153",
                     "https://api.weather.gov/zones/forecast/GAZ154",
@@ -157,16 +136,16 @@
                 ],
                 "references": [
                     {
-                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11610874c354aa272d86f413d773ace7239120cd.001.1",
-                        "identifier": "urn:oid:2.49.0.1.840.0.11610874c354aa272d86f413d773ace7239120cd.001.1",
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ed450a96728a592a24c034ce3ac68d57b549781.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.9ed450a96728a592a24c034ce3ac68d57b549781.001.1",
                         "sender": "w-nws.webmaster@noaa.gov",
-                        "sent": "2026-12-13T13:59:00-05:00"
+                        "sent": "2026-12-13T23:50:00-05:00"
                     }
                 ],
-                "sent": "2026-12-13T23:50:00-05:00",
-                "effective": "2026-12-13T23:50:00-05:00",
-                "onset": "2026-12-13T23:50:00-05:00",
-                "expires": "2026-12-14T16:00:00-05:00",
+                "sent": "2026-12-14T12:43:00-05:00",
+                "effective": "2026-12-14T12:43:00-05:00",
+                "onset": "2026-12-14T12:43:00-05:00",
+                "expires": "2026-12-15T06:00:00-05:00",
                 "ends": "2026-12-15T06:00:00-05:00",
                 "status": "Actual",
                 "messageType": "Update",
@@ -177,8 +156,8 @@
                 "event": "Flood Watch",
                 "sender": "w-nws.webmaster@noaa.gov",
                 "senderName": "NWS Jacksonville FL",
-                "headline": "Flood Watch issued December 13 at 11:50PM EST until December 15 at 6:00AM EST by NWS Jacksonville FL",
-                "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of Florida, including the following areas, Baker,\nBradford, Central Marion, Coastal Duval, Coastal Flagler, Coastal\nNassau, Eastern Alachua, Eastern Clay, Eastern Hamilton, Eastern\nMarion, Eastern Putnam, Gilchrist, Inland Flagler, Inland Nassau,\nNortheast Coastal St. Johns, Northern Columbia, Northern Inland St.\nJohns, South Central Duval, Southeast Coastal St. Johns,\nSoutheastern Columbia, Southern Inland St. Johns, Southwestern\nColumbia, Suwannee, Trout River, Union, Western Alachua, Western\nClay, Western Duval, Western Hamilton, Western Marion, Western\nPutnam and Western St. Johns and southeast Georgia, including the\nfollowing areas, Appling, Atkinson, Bacon, Brantley, Clinch,\nCoastal Camden, Coastal Glynn, Coffee, Echols, Inland Camden,\nInland Glynn, Jeff Davis, Northeastern Charlton, Northern Ware,\nPierce, Southern Ware, Wayne and Western Charlton.\n\n* WHEN...Through late Monday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Extensive\nstreet flooding is expected.\n\n* ADDITIONAL DETAILS...\n- Several waves of heavy downpours and embedded thunderstorms will\ncontinue through tonight. Storm total rainfall of 3 to 6 inches\nis expected, with localized amounts up to 9 inches possible,\nparticularly in the Suwannee Valley and north central Florida.\n- http://www.weather.gov/safety/flood",
+                "headline": "Flood Watch issued December 14 at 12:43PM EST until December 15 at 6:00AM EST by NWS Jacksonville FL",
+                "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of Florida, including the following areas, Baker,\nBradford, Central Marion, Coastal Duval, Coastal Flagler, Coastal\nNassau, Eastern Alachua, Eastern Clay, Eastern Hamilton, Eastern\nMarion, Eastern Putnam, Gilchrist, Inland Flagler, Inland Nassau,\nNortheast Coastal St. Johns, Northern Columbia, Northern Inland St.\nJohns, South Central Duval, Southeast Coastal St. Johns,\nSoutheastern Columbia, Southern Inland St. Johns, Southwestern\nColumbia, Suwannee, Trout River, Union, Western Alachua, Western\nClay, Western Duval, Western Hamilton, Western Marion, Western\nPutnam and Western St. Johns and southeast Georgia, including the\nfollowing areas, Brantley, Clinch, Coastal Camden, Coastal Glynn,\nEchols, Inland Camden, Inland Glynn, Northeastern Charlton,\nNorthern Ware, Southern Ware and Western Charlton.\n\n* WHEN...Through late tonight.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Extensive\nstreet flooding and flooding of creeks and rivers are possible.\n\n* ADDITIONAL DETAILS...\n- Will continue to have periods of heavy downpours and embedded\nthunderstorms through tonight. Storm total rainfall of 3 to 6\ninches is expected, with localized amounts up to 9 inches\npossible, particularly in the Suwannee Valley and north central\nFlorida.\n- http://www.weather.gov/safety/flood",
                 "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
                 "response": "Prepare",
                 "note": null,
@@ -187,10 +166,10 @@
                         "FFAJAX"
                     ],
                     "WMOidentifier": [
-                        "WGUS62 KJAX 140450"
+                        "WGUS62 KJAX 141743"
                     ],
                     "NWSheadline": [
-                        "FLOOD WATCH REMAINS IN EFFECT THROUGH LATE MONDAY NIGHT"
+                        "FLOOD WATCH REMAINS IN EFFECT THROUGH LATE TONIGHT"
                     ],
                     "BLOCKCHANNEL": [
                         "EAS",
@@ -207,7 +186,7 @@
                         "2026-12-15T06:00:00-05:00"
                     ],
                     "expiredReferences": [
-                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.74ee79b82115dbdbed7627ef91f7e9887fb00af6.001.1,2026-12-12T21:35:00-05:00"
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.11610874c354aa272d86f413d773ace7239120cd.001.1,2026-12-13T13:59:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.74ee79b82115dbdbed7627ef91f7e9887fb00af6.001.1,2026-12-12T21:35:00-05:00"
                     ]
                 },
                 "scope": "Public",
@@ -226,5 +205,5 @@
         }
     ],
     "title": "Current watches, warnings, and advisories for 29.6436 N, 82.3549 W",
-    "updated": "2026-12-14T06:43:32+00:00"
+    "updated": "2026-12-15T02:45:32+00:00"
 }
