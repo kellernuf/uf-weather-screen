@@ -42,7 +42,7 @@
             }
         }
     ],
-    "id": "https://api.weather.gov/stations/KGNV/observations/2026-12-17T13:40:00+00:00",
+    "id": "https://api.weather.gov/stations/KGNV/observations/2026-12-17T18:10:00+00:00",
     "type": "Feature",
     "geometry": {
         "type": "Point",
@@ -52,7 +52,7 @@
         ]
     },
     "properties": {
-        "@id": "https://api.weather.gov/stations/KGNV/observations/2026-12-17T13:40:00+00:00",
+        "@id": "https://api.weather.gov/stations/KGNV/observations/2026-12-17T18:10:00+00:00",
         "@type": "wx:ObservationStation",
         "elevation": {
             "unitCode": "wmoUnit:m",
@@ -63,24 +63,24 @@
         "stationName": "Gainesville, Gainesville Regional Airport",
         "provider": "ASOS-HFM",
         "subProvider": "",
-        "timestamp": "2026-12-17T13:40:00+00:00",
+        "timestamp": "2026-12-17T18:10:00+00:00",
         "rawMessage": "",
-        "textDescription": "Clear",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+        "textDescription": "Cloudy",
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=medium",
         "presentWeather": [],
         "temperature": {
             "unitCode": "wmoUnit:degC",
-            "value": 7,
+            "value": 15,
             "qualityControl": "V"
         },
         "dewpoint": {
             "unitCode": "wmoUnit:degC",
-            "value": 1,
+            "value": 6,
             "qualityControl": "V"
         },
         "windDirection": {
             "unitCode": "wmoUnit:degree_(angle)",
-            "value": 10,
+            "value": 20,
             "qualityControl": "V"
         },
         "windSpeed": {
@@ -95,7 +95,7 @@
         },
         "barometricPressure": {
             "unitCode": "wmoUnit:Pa",
-            "value": 102675.3,
+            "value": 102472.12,
             "qualityControl": "V"
         },
         "seaLevelPressure": {
@@ -123,12 +123,12 @@
         },
         "relativeHumidity": {
             "unitCode": "wmoUnit:percent",
-            "value": 65.625930527634,
+            "value": 54.885561091568,
             "qualityControl": "V"
         },
         "windChill": {
             "unitCode": "wmoUnit:degC",
-            "value": 4.536172567092778,
+            "value": null,
             "qualityControl": "V"
         },
         "heatIndex": {
@@ -140,9 +140,9 @@
             {
                 "base": {
                     "unitCode": "wmoUnit:m",
-                    "value": 3810
+                    "value": 1828.8
                 },
-                "amount": "CLR"
+                "amount": "OVC"
             }
         ]
     }
