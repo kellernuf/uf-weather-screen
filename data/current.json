@@ -42,7 +42,7 @@
             }
         }
     ],
-    "id": "https://api.weather.gov/stations/KGNV/observations/2026-12-18T01:20:00+00:00",
+    "id": "https://api.weather.gov/stations/KGNV/observations/2026-12-18T06:45:00+00:00",
     "type": "Feature",
     "geometry": {
         "type": "Point",
@@ -52,7 +52,7 @@
         ]
     },
     "properties": {
-        "@id": "https://api.weather.gov/stations/KGNV/observations/2026-12-18T01:20:00+00:00",
+        "@id": "https://api.weather.gov/stations/KGNV/observations/2026-12-18T06:45:00+00:00",
         "@type": "wx:ObservationStation",
         "elevation": {
             "unitCode": "wmoUnit:m",
@@ -63,19 +63,19 @@
         "stationName": "Gainesville, Gainesville Regional Airport",
         "provider": "ASOS-HFM",
         "subProvider": "",
-        "timestamp": "2026-12-18T01:20:00+00:00",
+        "timestamp": "2026-12-18T06:45:00+00:00",
         "rawMessage": "",
         "textDescription": "Clear",
         "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
         "presentWeather": [],
         "temperature": {
             "unitCode": "wmoUnit:degC",
-            "value": 8,
+            "value": 6,
             "qualityControl": "V"
         },
         "dewpoint": {
             "unitCode": "wmoUnit:degC",
-            "value": 8,
+            "value": 6,
             "qualityControl": "V"
         },
         "windDirection": {
@@ -95,7 +95,7 @@
         },
         "barometricPressure": {
             "unitCode": "wmoUnit:Pa",
-            "value": 102302.8,
+            "value": 102133.48,
             "qualityControl": "V"
         },
         "seaLevelPressure": {
