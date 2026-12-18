@@ -68,7 +68,11 @@
                 "stationIdentifier": "KGNV",
                 "name": "Gainesville, Gainesville Regional Airport",
                 "timeZone": "America/New_York",
-                "provider": "ASOS-HFM",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -103,8 +107,12 @@
                 "stationIdentifier": "KX60",
                 "name": "Williston Montbrook Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG"
+                ],
                 "provider": "NonFedAWOS",
-                "subProvider": "TG",
+                "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
                     "value": 34134.186134409
@@ -138,8 +146,13 @@
                 "stationIdentifier": "K42J",
                 "name": "Keystone Heights Airport",
                 "timeZone": "America/New_York",
-                "provider": "NonFedAWOS",
-                "subProvider": "TG",
+                "dataProviders": [
+                    "OTHER-MTR",
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
                     "value": 37192.655583351
@@ -173,6 +186,10 @@
                 "stationIdentifier": "KOCF",
                 "name": "Ocala International Airport - Jim Taylor Field",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS-HFM",
+                    "OTHER-MTR"
+                ],
                 "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
@@ -208,6 +225,9 @@
                 "stationIdentifier": "KLCQ",
                 "name": "Lake City Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -243,8 +263,13 @@
                 "stationIdentifier": "K28J",
                 "name": "Palatka Kay Larkin Field",
                 "timeZone": "America/New_York",
-                "provider": "NonFedAWOS",
-                "subProvider": "TG",
+                "dataProviders": [
+                    "OTHER-MTR",
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG"
+                ],
+                "provider": "OTHER-MTR",
+                "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
                     "value": 64617.938600384
@@ -278,6 +303,9 @@
                 "stationIdentifier": "KCTY",
                 "name": "Cross City Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS"
+                ],
                 "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
@@ -313,6 +341,9 @@
                 "stationIdentifier": "KVQQ",
                 "name": "Cecil Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -348,6 +379,9 @@
                 "stationIdentifier": "KNIP",
                 "name": "Jacksonville Naval Air Station",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS"
+                ],
                 "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
@@ -383,6 +417,9 @@
                 "stationIdentifier": "K24J",
                 "name": "Suwannee County Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -418,6 +455,10 @@
                 "stationIdentifier": "KSGJ",
                 "name": "Northeast Florida Regional Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS-HFM",
+                    "OTHER-MTR"
+                ],
                 "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
@@ -453,7 +494,11 @@
                 "stationIdentifier": "KLEE",
                 "name": "Leesburg International Airport",
                 "timeZone": "America/New_York",
-                "provider": "ASOS-HFM",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -488,6 +533,10 @@
                 "stationIdentifier": "KCRG",
                 "name": "Jacksonville Craig Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS-HFM",
+                    "ASOS"
+                ],
                 "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
@@ -523,6 +572,9 @@
                 "stationIdentifier": "KFIN",
                 "name": "Flagler County Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -558,6 +610,10 @@
                 "stationIdentifier": "KJAX",
                 "name": "Jacksonville International Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS-HFM",
+                    "ASOS"
+                ],
                 "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
@@ -593,6 +649,9 @@
                 "stationIdentifier": "KDED",
                 "name": "DeLand Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -628,6 +687,9 @@
                 "stationIdentifier": "KNRB",
                 "name": "Mayport Naval Station - Adm David L. McDonald Field",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS"
+                ],
                 "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
@@ -663,8 +725,12 @@
                 "stationIdentifier": "KFPY",
                 "name": "Perry-Foley Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG"
+                ],
                 "provider": "NonFedAWOS",
-                "subProvider": "TG",
+                "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
                     "value": 127142.88753812
@@ -698,6 +764,10 @@
                 "stationIdentifier": "KDAB",
                 "name": "Daytona Beach International Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS-HFM",
+                    "ASOS"
+                ],
                 "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
@@ -733,6 +803,9 @@
                 "stationIdentifier": "KFHB",
                 "name": "Fernandina Beach Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -768,7 +841,11 @@
                 "stationIdentifier": "KSFB",
                 "name": "Orlando / Sanford Airport",
                 "timeZone": "America/New_York",
-                "provider": "ASOS-HFM",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -803,6 +880,9 @@
                 "stationIdentifier": "KEVB",
                 "name": "New Smyrna Beach Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -838,7 +918,11 @@
                 "stationIdentifier": "KVLD",
                 "name": "Valdosta Regional Airport",
                 "timeZone": "America/New_York",
-                "provider": "ASOS-HFM",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -873,6 +957,9 @@
                 "stationIdentifier": "KHOE",
                 "name": "Homerville Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -908,6 +995,9 @@
                 "stationIdentifier": "KVAD",
                 "name": "Moody Air Force Base",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -943,6 +1033,9 @@
                 "stationIdentifier": "KAYS",
                 "name": "Waycross / Ware County, Ga",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -978,6 +1071,9 @@
                 "stationIdentifier": "KSSI",
                 "name": "Brunswick, Malcolm McKinnon Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS"
+                ],
                 "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
@@ -1013,6 +1109,9 @@
                 "stationIdentifier": "KBQK",
                 "name": "Brunswick / Glynco",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1048,6 +1147,9 @@
                 "stationIdentifier": "KDQH",
                 "name": "Douglas, Douglas Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1083,7 +1185,11 @@
                 "stationIdentifier": "KTLH",
                 "name": "Tallahassee International Airport",
                 "timeZone": "America/New_York",
-                "provider": "ASOS-HFM",
+                "dataProviders": [
+                    "ASOS",
+                    "ASOS-HFM"
+                ],
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -1118,6 +1224,9 @@
                 "stationIdentifier": "KMGR",
                 "name": "Moultrie, Moultrie Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1153,6 +1262,9 @@
                 "stationIdentifier": "KJES",
                 "name": "Jesup-Wayne County Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1188,6 +1300,9 @@
                 "stationIdentifier": "KTMA",
                 "name": "Tifton Henry Tift Myers",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1223,6 +1338,9 @@
                 "stationIdentifier": "KBHC",
                 "name": "Baxley Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1258,6 +1376,9 @@
                 "stationIdentifier": "KFZG",
                 "name": "Fitzgerald Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1293,6 +1414,9 @@
                 "stationIdentifier": "KAZE",
                 "name": "Hazlehurst Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1328,7 +1452,12 @@
                 "stationIdentifier": "KLHW",
                 "name": "Wright Army Airfield (Fort Stewart)/Midcoast Regional Airport",
                 "timeZone": "America/New_York",
-                "provider": "OTHER-MTR",
+                "dataProviders": [
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG",
+                    "OTHER-MTR"
+                ],
+                "provider": "NonFedAWOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -1363,8 +1492,12 @@
                 "stationIdentifier": "KRVJ",
                 "name": "Swinton Smith Field at Reidsville Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "NonFedAWOS",
+                    "NonFedAWOS:TG"
+                ],
                 "provider": "NonFedAWOS",
-                "subProvider": "TG",
+                "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
                     "value": 269065.88164162
@@ -1398,6 +1531,9 @@
                 "stationIdentifier": "KABY",
                 "name": "Southwest Georgia Regional Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS"
+                ],
                 "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
@@ -1433,6 +1569,9 @@
                 "stationIdentifier": "KVDI",
                 "name": "Vidalia, Vidalia Municipal Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1468,6 +1607,9 @@
                 "stationIdentifier": "KSVN",
                 "name": "Hunter U. S. Army Airfield",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1503,6 +1645,9 @@
                 "stationIdentifier": "KEZM",
                 "name": "Eastman, Heart of Georgia Regional Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
@@ -1538,6 +1683,10 @@
                 "stationIdentifier": "KSAV",
                 "name": "Savannah-Hilton Head International Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "ASOS-HFM",
+                    "ASOS"
+                ],
                 "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
@@ -1573,6 +1722,9 @@
                 "stationIdentifier": "KHXD",
                 "name": "Hilton Head Island, Hilton Head Airport",
                 "timeZone": "America/New_York",
+                "dataProviders": [
+                    "OTHER-MTR"
+                ],
                 "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
