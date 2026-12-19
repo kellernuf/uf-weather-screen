@@ -1,9 +1,114 @@
 {
-    "@context": {
-        "@version": "1.1"
-    },
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
     "type": "FeatureCollection",
-    "features": [],
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ed4159ad52739799496e47c1c591e3aa2bb10bd.003.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ed4159ad52739799496e47c1c591e3aa2bb10bd.003.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1ed4159ad52739799496e47c1c591e3aa2bb10bd.003.1",
+                "areaDesc": "Inland Nassau; Union; Bradford; Eastern Alachua; Western Clay; Western Alachua; Western Duval; Inland Glynn; Inland Camden",
+                "geocode": {
+                    "SAME": [
+                        "012089",
+                        "012125",
+                        "012007",
+                        "012001",
+                        "012019",
+                        "012031",
+                        "013127",
+                        "013039"
+                    ],
+                    "UGC": [
+                        "FLZ024",
+                        "FLZ030",
+                        "FLZ031",
+                        "FLZ136",
+                        "FLZ232",
+                        "FLZ236",
+                        "FLZ425",
+                        "GAZ153",
+                        "GAZ165"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/FLZ024",
+                    "https://api.weather.gov/zones/forecast/FLZ030",
+                    "https://api.weather.gov/zones/forecast/FLZ031",
+                    "https://api.weather.gov/zones/forecast/FLZ136",
+                    "https://api.weather.gov/zones/forecast/FLZ232",
+                    "https://api.weather.gov/zones/forecast/FLZ236",
+                    "https://api.weather.gov/zones/forecast/FLZ425",
+                    "https://api.weather.gov/zones/forecast/GAZ153",
+                    "https://api.weather.gov/zones/forecast/GAZ165"
+                ],
+                "references": [],
+                "sent": "2026-12-19T10:23:00-05:00",
+                "effective": "2026-12-19T10:23:00-05:00",
+                "onset": "2026-12-20T02:00:00-05:00",
+                "expires": "2026-12-20T09:00:00-05:00",
+                "ends": "2026-12-20T09:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Frost Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Jacksonville FL",
+                "headline": "Frost Advisory issued December 19 at 10:23AM EST until December 20 at 9:00AM EST by NWS Jacksonville FL",
+                "description": "* WHAT...Temperatures as low as 33 will result in frost formation.\n\n* WHERE...In Florida, Inland Nassau, Western Clay, Western Duval,\nBradford, Eastern Alachua, Union, and Western Alachua Counties. In\nGeorgia, Inland Camden and Inland Glynn Counties.\n\n* WHEN...From 2 AM to 9 AM EST Sunday.\n\n* IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive\noutdoor plants may be killed if left uncovered.",
+                "instruction": "Take steps now to protect tender plants from the cold.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "NPWJAX"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS72 KJAX 191523"
+                    ],
+                    "NWSheadline": [
+                        "FROST ADVISORY IN EFFECT FROM 2 AM TO 9 AM EST SUNDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KJAX.FR.Y.0015.261220T0700Z-261220T1400Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-20T09:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "FRY"
+                    ]
+                }
+            }
+        }
+    ],
     "title": "Current watches, warnings, and advisories for 29.6436 N, 82.3549 W",
-    "updated": "2026-12-19T12:45:35+00:00"
+    "updated": "2026-12-19T17:17:38+00:00"
 }
