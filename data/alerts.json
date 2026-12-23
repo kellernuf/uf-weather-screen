@@ -1,9 +1,123 @@
 {
-    "@context": {
-        "@version": "1.1"
-    },
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
     "type": "FeatureCollection",
-    "features": [],
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1568243baa7e5d9b69b028e8875e4fe5a06290a5.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1568243baa7e5d9b69b028e8875e4fe5a06290a5.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1568243baa7e5d9b69b028e8875e4fe5a06290a5.002.1",
+                "areaDesc": "Inland Nassau; Union; Bradford; Gilchrist; Eastern Alachua; Trout River; Western Clay; Western Alachua; Western Duval; Inland Glynn; Coastal Glynn; Inland Camden; Coastal Camden",
+                "geocode": {
+                    "SAME": [
+                        "012089",
+                        "012125",
+                        "012007",
+                        "012041",
+                        "012001",
+                        "012031",
+                        "012019",
+                        "013127",
+                        "013039"
+                    ],
+                    "UGC": [
+                        "FLZ024",
+                        "FLZ030",
+                        "FLZ031",
+                        "FLZ035",
+                        "FLZ136",
+                        "FLZ225",
+                        "FLZ232",
+                        "FLZ236",
+                        "FLZ425",
+                        "GAZ153",
+                        "GAZ154",
+                        "GAZ165",
+                        "GAZ166"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/FLZ024",
+                    "https://api.weather.gov/zones/forecast/FLZ030",
+                    "https://api.weather.gov/zones/forecast/FLZ031",
+                    "https://api.weather.gov/zones/forecast/FLZ035",
+                    "https://api.weather.gov/zones/forecast/FLZ136",
+                    "https://api.weather.gov/zones/forecast/FLZ225",
+                    "https://api.weather.gov/zones/forecast/FLZ232",
+                    "https://api.weather.gov/zones/forecast/FLZ236",
+                    "https://api.weather.gov/zones/forecast/FLZ425",
+                    "https://api.weather.gov/zones/forecast/GAZ153",
+                    "https://api.weather.gov/zones/forecast/GAZ154",
+                    "https://api.weather.gov/zones/forecast/GAZ165",
+                    "https://api.weather.gov/zones/forecast/GAZ166"
+                ],
+                "references": [],
+                "sent": "2026-12-23T07:06:00-05:00",
+                "effective": "2026-12-23T07:06:00-05:00",
+                "onset": "2026-12-25T22:00:00-05:00",
+                "expires": "2026-12-24T04:00:00-05:00",
+                "ends": "2026-12-26T09:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Freeze Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Jacksonville FL",
+                "headline": "Freeze Watch issued December 23 at 7:06AM EST until December 26 at 9:00AM EST by NWS Jacksonville FL",
+                "description": "* WHAT...Sub-freezing temperatures as low as 30 possible.\n\n* WHERE...Portions of northeast and northern Florida and southeast\nGeorgia.\n\n* WHEN...From Friday evening through Saturday morning.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.",
+                "instruction": "Take steps now to protect tender plants from the cold.\n\nTo prevent water pipes from freezing; wrap or drain or allow them to\ndrip slowly.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "NPWJAX"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS72 KJAX 231206"
+                    ],
+                    "NWSheadline": [
+                        "FREEZE WATCH IN EFFECT FROM FRIDAY EVENING THROUGH SATURDAY MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KJAX.FZ.A.0021.261226T0300Z-261226T1400Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-26T09:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "FZA"
+                    ]
+                }
+            }
+        }
+    ],
     "title": "Current watches, warnings, and advisories for 29.6436 N, 82.3549 W",
-    "updated": "2026-12-23T07:45:00+00:00"
+    "updated": "2026-12-23T15:13:46+00:00"
 }
