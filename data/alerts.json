@@ -10,17 +10,16 @@
     "type": "FeatureCollection",
     "features": [
         {
-            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1568243baa7e5d9b69b028e8875e4fe5a06290a5.002.1",
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbcede2dae21f041fb13011397299f5385dbc2e6.003.1",
             "type": "Feature",
             "geometry": null,
             "properties": {
-                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1568243baa7e5d9b69b028e8875e4fe5a06290a5.002.1",
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbcede2dae21f041fb13011397299f5385dbc2e6.003.1",
                 "@type": "wx:Alert",
-                "id": "urn:oid:2.49.0.1.840.0.1568243baa7e5d9b69b028e8875e4fe5a06290a5.002.1",
-                "areaDesc": "Inland Nassau; Union; Bradford; Gilchrist; Eastern Alachua; Trout River; Western Clay; Western Alachua; Western Duval; Inland Glynn; Coastal Glynn; Inland Camden; Coastal Camden",
+                "id": "urn:oid:2.49.0.1.840.0.fbcede2dae21f041fb13011397299f5385dbc2e6.003.1",
+                "areaDesc": "Union; Bradford; Gilchrist; Eastern Alachua; Trout River; Western Clay; Western Alachua; Western Duval; Coastal Glynn; Coastal Camden",
                 "geocode": {
                     "SAME": [
-                        "012089",
                         "012125",
                         "012007",
                         "012041",
@@ -31,7 +30,6 @@
                         "013039"
                     ],
                     "UGC": [
-                        "FLZ024",
                         "FLZ030",
                         "FLZ031",
                         "FLZ035",
@@ -40,14 +38,11 @@
                         "FLZ232",
                         "FLZ236",
                         "FLZ425",
-                        "GAZ153",
                         "GAZ154",
-                        "GAZ165",
                         "GAZ166"
                     ]
                 },
                 "affectedZones": [
-                    "https://api.weather.gov/zones/forecast/FLZ024",
                     "https://api.weather.gov/zones/forecast/FLZ030",
                     "https://api.weather.gov/zones/forecast/FLZ031",
                     "https://api.weather.gov/zones/forecast/FLZ035",
@@ -56,19 +51,24 @@
                     "https://api.weather.gov/zones/forecast/FLZ232",
                     "https://api.weather.gov/zones/forecast/FLZ236",
                     "https://api.weather.gov/zones/forecast/FLZ425",
-                    "https://api.weather.gov/zones/forecast/GAZ153",
                     "https://api.weather.gov/zones/forecast/GAZ154",
-                    "https://api.weather.gov/zones/forecast/GAZ165",
                     "https://api.weather.gov/zones/forecast/GAZ166"
                 ],
-                "references": [],
-                "sent": "2026-12-23T07:06:00-05:00",
-                "effective": "2026-12-23T07:06:00-05:00",
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1568243baa7e5d9b69b028e8875e4fe5a06290a5.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.1568243baa7e5d9b69b028e8875e4fe5a06290a5.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-23T07:06:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-23T23:14:00-05:00",
+                "effective": "2026-12-23T23:14:00-05:00",
                 "onset": "2026-12-25T22:00:00-05:00",
-                "expires": "2026-12-24T04:00:00-05:00",
+                "expires": "2026-12-25T08:00:00-05:00",
                 "ends": "2026-12-26T09:00:00-05:00",
                 "status": "Actual",
-                "messageType": "Alert",
+                "messageType": "Update",
                 "category": "Met",
                 "severity": "Severe",
                 "certainty": "Possible",
@@ -76,8 +76,8 @@
                 "event": "Freeze Watch",
                 "sender": "w-nws.webmaster@noaa.gov",
                 "senderName": "NWS Jacksonville FL",
-                "headline": "Freeze Watch issued December 23 at 7:06AM EST until December 26 at 9:00AM EST by NWS Jacksonville FL",
-                "description": "* WHAT...Sub-freezing temperatures as low as 30 possible.\n\n* WHERE...Portions of northeast and northern Florida and southeast\nGeorgia.\n\n* WHEN...From Friday evening through Saturday morning.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.",
+                "headline": "Freeze Watch issued December 23 at 11:14PM EST until December 26 at 9:00AM EST by NWS Jacksonville FL",
+                "description": "* WHAT...Sub-freezing temperatures as low as 28 possible.\n\n* WHERE...In Florida, Trout River, Western Clay, Western Duval,\nBradford, Eastern Alachua, Gilchrist, Union, and Western Alachua\nCounties. In Georgia, Coastal Camden and Coastal Glynn Counties.\n\n* WHEN...From Friday evening through Saturday morning.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.",
                 "instruction": "Take steps now to protect tender plants from the cold.\n\nTo prevent water pipes from freezing; wrap or drain or allow them to\ndrip slowly.",
                 "response": "Prepare",
                 "note": null,
@@ -86,10 +86,10 @@
                         "NPWJAX"
                     ],
                     "WMOidentifier": [
-                        "WWUS72 KJAX 231206"
+                        "WWUS72 KJAX 240414"
                     ],
                     "NWSheadline": [
-                        "FREEZE WATCH IN EFFECT FROM FRIDAY EVENING THROUGH SATURDAY MORNING"
+                        "FREEZE WATCH REMAINS IN EFFECT FROM FRIDAY EVENING THROUGH SATURDAY MORNING"
                     ],
                     "BLOCKCHANNEL": [
                         "EAS",
@@ -97,7 +97,7 @@
                         "CMAS"
                     ],
                     "VTEC": [
-                        "/O.NEW.KJAX.FZ.A.0021.261226T0300Z-261226T1400Z/"
+                        "/O.CON.KJAX.FZ.A.0021.261226T0300Z-261226T1400Z/"
                     ],
                     "eventEndingTime": [
                         "2026-12-26T09:00:00-05:00"
@@ -119,5 +119,5 @@
         }
     ],
     "title": "Current watches, warnings, and advisories for 29.6436 N, 82.3549 W",
-    "updated": "2026-12-24T00:50:12+00:00"
+    "updated": "2026-12-24T06:49:40+00:00"
 }
