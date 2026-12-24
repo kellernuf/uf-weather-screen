@@ -40,9 +40,9 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "BaselineForecastGenerator",
-        "generatedAt": "2026-12-23T20:42:41+00:00",
-        "updateTime": "2026-12-23T18:21:24+00:00",
-        "validTimes": "2026-12-23T12:00:00+00:00/P7DT13H",
+        "generatedAt": "2026-12-24T00:50:36+00:00",
+        "updateTime": "2026-12-23T23:46:27+00:00",
+        "validTimes": "2026-12-23T17:00:00+00:00/P7DT8H",
         "elevation": {
             "unitCode": "wmoUnit:m",
             "value": 29.8704
@@ -50,27 +50,8 @@
         "periods": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-23T15:00:00-05:00",
-                "endTime": "2026-12-23T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 76,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 27
-                },
-                "windSpeed": "13 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/tsra_sct,30?size=medium",
-                "shortForecast": "Chance Showers And Thunderstorms",
-                "detailedForecast": "A chance of showers and thunderstorms. Mostly cloudy. High near 76, with temperatures falling to around 75 in the afternoon. South wind around 13 mph, with gusts as high as 20 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-23T18:00:00-05:00",
+                "startTime": "2026-12-23T19:00:00-05:00",
                 "endTime": "2026-12-24T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 67,
@@ -83,11 +64,11 @@
                 "windSpeed": "13 mph",
                 "windDirection": "S",
                 "icon": "https://api.weather.gov/icons/land/night/tsra,50/tsra,70?size=medium",
-                "shortForecast": "Chance Showers And Thunderstorms then Showers And Thunderstorms Likely",
-                "detailedForecast": "A chance of showers and thunderstorms before 10pm, then showers and thunderstorms likely. Mostly cloudy. Low around 67, with temperatures rising to around 70 overnight. South wind around 13 mph, with gusts as high as 20 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible."
+                "shortForecast": "Showers And Thunderstorms Likely",
+                "detailedForecast": "Showers and thunderstorms likely. Mostly cloudy. Low around 67, with temperatures rising to around 70 overnight. South wind around 13 mph, with gusts as high as 20 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
             },
             {
-                "number": 3,
+                "number": 2,
                 "name": "Thursday",
                 "startTime": "2026-12-24T06:00:00-05:00",
                 "endTime": "2026-12-24T18:00:00-05:00",
@@ -106,7 +87,7 @@
                 "detailedForecast": "Showers and thunderstorms. Cloudy. High near 71, with temperatures falling to around 54 in the afternoon. West wind 12 to 18 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
             },
             {
-                "number": 4,
+                "number": 3,
                 "name": "Thursday Night",
                 "startTime": "2026-12-24T18:00:00-05:00",
                 "endTime": "2026-12-25T06:00:00-05:00",
@@ -122,10 +103,10 @@
                 "windDirection": "NW",
                 "icon": "https://api.weather.gov/icons/land/night/rain_showers,100/bkn?size=medium",
                 "shortForecast": "Rain Showers then Mostly Cloudy",
-                "detailedForecast": "Rain showers before midnight. Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. Wind chill values as low as 27. Northwest wind 12 to 16 mph, with gusts as high as 24 mph. Chance of precipitation is 100%."
+                "detailedForecast": "Rain showers before midnight. Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. Wind chill values as low as 27. Northwest wind 12 to 16 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
             },
             {
-                "number": 5,
+                "number": 4,
                 "name": "Christmas Day",
                 "startTime": "2026-12-25T06:00:00-05:00",
                 "endTime": "2026-12-25T18:00:00-05:00",
@@ -141,10 +122,10 @@
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
                 "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. North wind 8 to 13 mph, with gusts as high as 20 mph."
+                "detailedForecast": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. Wind chill values as low as 24. North wind 8 to 13 mph, with gusts as high as 20 mph."
             },
             {
-                "number": 6,
+                "number": 5,
                 "name": "Friday Night",
                 "startTime": "2026-12-25T18:00:00-05:00",
                 "endTime": "2026-12-26T06:00:00-05:00",
@@ -160,10 +141,10 @@
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
                 "shortForecast": "Mostly Clear then Areas Of Frost",
-                "detailedForecast": "Areas of frost between 1am and 3am. Mostly clear, with a low around 30."
+                "detailedForecast": "Areas of frost between 1am and 3am. Mostly clear. Low around 30, with temperatures rising to around 31 overnight. North wind 3 to 7 mph."
             },
             {
-                "number": 7,
+                "number": 6,
                 "name": "Saturday",
                 "startTime": "2026-12-26T06:00:00-05:00",
                 "endTime": "2026-12-26T18:00:00-05:00",
@@ -182,7 +163,7 @@
                 "detailedForecast": "Areas of frost before 8am. Sunny, with a high near 62."
             },
             {
-                "number": 8,
+                "number": 7,
                 "name": "Saturday Night",
                 "startTime": "2026-12-26T18:00:00-05:00",
                 "endTime": "2026-12-27T06:00:00-05:00",
@@ -201,7 +182,7 @@
                 "detailedForecast": "A slight chance of rain showers after 1am. Partly cloudy, with a low around 47. Chance of precipitation is 20%."
             },
             {
-                "number": 9,
+                "number": 8,
                 "name": "Sunday",
                 "startTime": "2026-12-27T06:00:00-05:00",
                 "endTime": "2026-12-27T18:00:00-05:00",
@@ -220,7 +201,7 @@
                 "detailedForecast": "A chance of rain showers. Partly sunny, with a high near 67. Chance of precipitation is 30%."
             },
             {
-                "number": 10,
+                "number": 9,
                 "name": "Sunday Night",
                 "startTime": "2026-12-27T18:00:00-05:00",
                 "endTime": "2026-12-28T06:00:00-05:00",
@@ -239,7 +220,7 @@
                 "detailedForecast": "A chance of rain showers before 7pm. Partly cloudy, with a low around 42. Chance of precipitation is 30%."
             },
             {
-                "number": 11,
+                "number": 10,
                 "name": "Monday",
                 "startTime": "2026-12-28T06:00:00-05:00",
                 "endTime": "2026-12-28T18:00:00-05:00",
@@ -258,7 +239,7 @@
                 "detailedForecast": "Patchy frost between 7am and 8am. Sunny, with a high near 62."
             },
             {
-                "number": 12,
+                "number": 11,
                 "name": "Monday Night",
                 "startTime": "2026-12-28T18:00:00-05:00",
                 "endTime": "2026-12-29T06:00:00-05:00",
@@ -277,7 +258,7 @@
                 "detailedForecast": "Mostly clear, with a low around 39."
             },
             {
-                "number": 13,
+                "number": 12,
                 "name": "Tuesday",
                 "startTime": "2026-12-29T06:00:00-05:00",
                 "endTime": "2026-12-29T18:00:00-05:00",
@@ -296,7 +277,7 @@
                 "detailedForecast": "Sunny, with a high near 62."
             },
             {
-                "number": 14,
+                "number": 13,
                 "name": "Tuesday Night",
                 "startTime": "2026-12-29T18:00:00-05:00",
                 "endTime": "2026-12-30T06:00:00-05:00",
@@ -313,6 +294,25 @@
                 "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
                 "shortForecast": "Partly Cloudy",
                 "detailedForecast": "Partly cloudy, with a low around 38."
+            },
+            {
+                "number": 14,
+                "name": "Wednesday",
+                "startTime": "2026-12-30T06:00:00-05:00",
+                "endTime": "2026-12-30T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 61,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 2
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "N",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+                "shortForecast": "Partly Sunny",
+                "detailedForecast": "Partly sunny, with a high near 61."
             }
         ]
     }

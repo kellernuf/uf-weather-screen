@@ -147,11 +147,11 @@
                 "name": "Keystone Heights Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "OTHER-MTR",
                     "NonFedAWOS",
-                    "NonFedAWOS:TG"
+                    "NonFedAWOS:TG",
+                    "OTHER-MTR"
                 ],
-                "provider": "OTHER-MTR",
+                "provider": "NonFedAWOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -187,10 +187,10 @@
                 "name": "Ocala International Airport - Jim Taylor Field",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS-HFM",
-                    "OTHER-MTR"
+                    "OTHER-MTR",
+                    "ASOS-HFM"
                 ],
-                "provider": "ASOS-HFM",
+                "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -456,10 +456,10 @@
                 "name": "Northeast Florida Regional Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS-HFM",
-                    "OTHER-MTR"
+                    "OTHER-MTR",
+                    "ASOS-HFM"
                 ],
-                "provider": "ASOS-HFM",
+                "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -534,10 +534,10 @@
                 "name": "Jacksonville Craig Municipal Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS-HFM",
-                    "ASOS"
+                    "ASOS",
+                    "ASOS-HFM"
                 ],
-                "provider": "ASOS-HFM",
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -611,10 +611,10 @@
                 "name": "Jacksonville International Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS-HFM",
-                    "ASOS"
+                    "ASOS",
+                    "ASOS-HFM"
                 ],
-                "provider": "ASOS-HFM",
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -765,10 +765,10 @@
                 "name": "Daytona Beach International Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS-HFM",
-                    "ASOS"
+                    "ASOS",
+                    "ASOS-HFM"
                 ],
-                "provider": "ASOS-HFM",
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -842,10 +842,10 @@
                 "name": "Orlando / Sanford Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS",
-                    "ASOS-HFM"
+                    "ASOS-HFM",
+                    "ASOS"
                 ],
-                "provider": "ASOS",
+                "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -1453,11 +1453,11 @@
                 "name": "Wright Army Airfield (Fort Stewart)/Midcoast Regional Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
+                    "OTHER-MTR",
                     "NonFedAWOS",
-                    "NonFedAWOS:TG",
-                    "OTHER-MTR"
+                    "NonFedAWOS:TG"
                 ],
-                "provider": "NonFedAWOS",
+                "provider": "OTHER-MTR",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -1684,10 +1684,10 @@
                 "name": "Savannah-Hilton Head International Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS-HFM",
-                    "ASOS"
+                    "ASOS",
+                    "ASOS-HFM"
                 ],
-                "provider": "ASOS-HFM",
+                "provider": "ASOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
