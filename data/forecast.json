@@ -40,7 +40,7 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "BaselineForecastGenerator",
-        "generatedAt": "2026-12-25T23:21:41+00:00",
+        "generatedAt": "2026-12-26T03:08:59+00:00",
         "updateTime": "2026-12-25T22:01:38+00:00",
         "validTimes": "2026-12-25T16:00:00+00:00/P7DT9H",
         "elevation": {
@@ -51,7 +51,7 @@
             {
                 "number": 1,
                 "name": "Tonight",
-                "startTime": "2026-12-25T18:00:00-05:00",
+                "startTime": "2026-12-25T22:00:00-05:00",
                 "endTime": "2026-12-26T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 28,
@@ -61,11 +61,11 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "2 to 7 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/night/cold?size=medium",
                 "shortForecast": "Widespread Frost",
-                "detailedForecast": "Widespread frost after 11pm. Mostly clear. Low around 28, with temperatures rising to around 29 overnight. Wind chill values as low as 24. North wind 2 to 7 mph."
+                "detailedForecast": "Widespread frost after 11pm. Clear. Low around 28, with temperatures rising to around 29 overnight. Wind chill values as low as 24. North wind around 5 mph."
             },
             {
                 "number": 2,
