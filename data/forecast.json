@@ -40,9 +40,9 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "BaselineForecastGenerator",
-        "generatedAt": "2026-12-26T23:08:06+00:00",
-        "updateTime": "2026-12-26T18:20:58+00:00",
-        "validTimes": "2026-12-26T12:00:00+00:00/P7DT13H",
+        "generatedAt": "2026-12-27T02:29:25+00:00",
+        "updateTime": "2026-12-26T23:36:16+00:00",
+        "validTimes": "2026-12-26T17:00:00+00:00/P7DT8H",
         "elevation": {
             "unitCode": "wmoUnit:m",
             "value": 29.8704
@@ -51,7 +51,7 @@
             {
                 "number": 1,
                 "name": "Tonight",
-                "startTime": "2026-12-26T18:00:00-05:00",
+                "startTime": "2026-12-26T21:00:00-05:00",
                 "endTime": "2026-12-27T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 47,
@@ -61,11 +61,11 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 7
                 },
-                "windSpeed": "2 to 7 mph",
+                "windSpeed": "2 to 6 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
                 "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy. Low around 47, with temperatures rising to around 49 overnight. Northeast wind 2 to 7 mph."
+                "detailedForecast": "Mostly cloudy. Low around 47, with temperatures rising to around 49 overnight. Northeast wind 2 to 6 mph."
             },
             {
                 "number": 2,
