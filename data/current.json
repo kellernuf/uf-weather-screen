@@ -42,7 +42,7 @@
             }
         }
     ],
-    "id": "https://api.weather.gov/stations/KGNV/observations/2026-12-27T20:10:00+00:00",
+    "id": "https://api.weather.gov/stations/KGNV/observations/2026-12-27T23:40:00+00:00",
     "type": "Feature",
     "geometry": {
         "type": "Point",
@@ -52,7 +52,7 @@
         ]
     },
     "properties": {
-        "@id": "https://api.weather.gov/stations/KGNV/observations/2026-12-27T20:10:00+00:00",
+        "@id": "https://api.weather.gov/stations/KGNV/observations/2026-12-27T23:40:00+00:00",
         "@type": "wx:ObservationStation",
         "elevation": {
             "unitCode": "wmoUnit:m",
@@ -63,29 +63,29 @@
         "stationName": "Gainesville, Gainesville Regional Airport",
         "provider": "ASOS-HFM",
         "subProvider": "",
-        "timestamp": "2026-12-27T20:10:00+00:00",
+        "timestamp": "2026-12-27T23:40:00+00:00",
         "rawMessage": "",
         "textDescription": "Cloudy",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=medium",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=medium",
         "presentWeather": [],
         "temperature": {
             "unitCode": "wmoUnit:degC",
-            "value": 22,
+            "value": 13,
             "qualityControl": "V"
         },
         "dewpoint": {
             "unitCode": "wmoUnit:degC",
-            "value": 14,
+            "value": 13,
             "qualityControl": "V"
         },
         "windDirection": {
             "unitCode": "wmoUnit:degree_(angle)",
-            "value": 230,
+            "value": 0,
             "qualityControl": "V"
         },
         "windSpeed": {
             "unitCode": "wmoUnit:km_h-1",
-            "value": 22.212,
+            "value": 0,
             "qualityControl": "V"
         },
         "windGust": {
@@ -95,7 +95,7 @@
         },
         "barometricPressure": {
             "unitCode": "wmoUnit:Pa",
-            "value": 101523.93,
+            "value": 101625.52,
             "qualityControl": "V"
         },
         "seaLevelPressure": {
@@ -123,7 +123,7 @@
         },
         "relativeHumidity": {
             "unitCode": "wmoUnit:percent",
-            "value": 60.470206383168,
+            "value": 100,
             "qualityControl": "V"
         },
         "windChill": {
@@ -133,28 +133,21 @@
         },
         "heatIndex": {
             "unitCode": "wmoUnit:degC",
-            "value": 21.834499833338334,
+            "value": null,
             "qualityControl": "V"
         },
         "cloudLayers": [
             {
                 "base": {
                     "unitCode": "wmoUnit:m",
-                    "value": 1097.28
-                },
-                "amount": "SCT"
-            },
-            {
-                "base": {
-                    "unitCode": "wmoUnit:m",
-                    "value": 1524
+                    "value": 2438.4
                 },
                 "amount": "BKN"
             },
             {
                 "base": {
                     "unitCode": "wmoUnit:m",
-                    "value": 2133.6
+                    "value": 2743.2
                 },
                 "amount": "OVC"
             }
