@@ -40,9 +40,9 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "HourlyForecastGenerator",
-        "generatedAt": "2026-12-28T17:18:04+00:00",
-        "updateTime": "2026-12-28T16:40:02+00:00",
-        "validTimes": "2026-12-28T10:00:00+00:00/P7DT15H",
+        "generatedAt": "2026-12-29T01:08:43+00:00",
+        "updateTime": "2026-12-28T23:51:36+00:00",
+        "validTimes": "2026-12-28T17:00:00+00:00/P7DT8H",
         "elevation": {
             "unitCode": "wmoUnit:m",
             "value": 29.8704
@@ -50,222 +50,6 @@
         "periods": [
             {
                 "number": 1,
-                "name": "",
-                "startTime": "2026-12-28T12:00:00-05:00",
-                "endTime": "2026-12-28T13:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 56,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 5.555555555555555
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 62
-                },
-                "windSpeed": "7 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 2,
-                "name": "",
-                "startTime": "2026-12-28T13:00:00-05:00",
-                "endTime": "2026-12-28T14:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 59,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 5.555555555555555
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 57
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-                "shortForecast": "Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 3,
-                "name": "",
-                "startTime": "2026-12-28T14:00:00-05:00",
-                "endTime": "2026-12-28T15:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 60,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 5.555555555555555
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 51
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-                "shortForecast": "Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 4,
-                "name": "",
-                "startTime": "2026-12-28T15:00:00-05:00",
-                "endTime": "2026-12-28T16:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 61,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 5.555555555555555
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 49
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-                "shortForecast": "Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 5,
-                "name": "",
-                "startTime": "2026-12-28T16:00:00-05:00",
-                "endTime": "2026-12-28T17:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 62,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 5.555555555555555
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 48
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-                "shortForecast": "Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 6,
-                "name": "",
-                "startTime": "2026-12-28T17:00:00-05:00",
-                "endTime": "2026-12-28T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 58,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 5.555555555555555
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 53
-                },
-                "windSpeed": "5 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-                "shortForecast": "Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 7,
-                "name": "",
-                "startTime": "2026-12-28T18:00:00-05:00",
-                "endTime": "2026-12-28T19:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 53,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 6.111111111111111
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 69
-                },
-                "windSpeed": "5 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
-                "shortForecast": "Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 8,
-                "name": "",
-                "startTime": "2026-12-28T19:00:00-05:00",
-                "endTime": "2026-12-28T20:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 50,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 6.111111111111111
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 77
-                },
-                "windSpeed": "3 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 9,
                 "name": "",
                 "startTime": "2026-12-28T20:00:00-05:00",
                 "endTime": "2026-12-28T21:00:00-05:00",
@@ -283,7 +67,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 80
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -292,12 +76,39 @@
                 "detailedForecast": ""
             },
             {
-                "number": 10,
+                "number": 2,
                 "name": "",
                 "startTime": "2026-12-28T21:00:00-05:00",
                 "endTime": "2026-12-28T22:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 47,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 0
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 5.555555555555555
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 83
+                },
+                "windSpeed": "1 mph",
+                "windDirection": "NW",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": ""
+            },
+            {
+                "number": 3,
+                "name": "",
+                "startTime": "2026-12-28T22:00:00-05:00",
+                "endTime": "2026-12-28T23:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 45,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -319,34 +130,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 11,
-                "name": "",
-                "startTime": "2026-12-28T22:00:00-05:00",
-                "endTime": "2026-12-28T23:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 45,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 5.555555555555555
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 93
-                },
-                "windSpeed": "1 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 12,
+                "number": 4,
                 "name": "",
                 "startTime": "2026-12-28T23:00:00-05:00",
                 "endTime": "2026-12-29T00:00:00-05:00",
@@ -373,12 +157,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 13,
+                "number": 5,
                 "name": "",
                 "startTime": "2026-12-29T00:00:00-05:00",
                 "endTime": "2026-12-29T01:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 42,
+                "temperature": 41,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -391,7 +175,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "0 mph",
                 "windDirection": "",
@@ -400,12 +184,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 14,
+                "number": 6,
                 "name": "",
                 "startTime": "2026-12-29T01:00:00-05:00",
                 "endTime": "2026-12-29T02:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 41,
+                "temperature": 40,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -418,7 +202,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "0 mph",
                 "windDirection": "",
@@ -427,12 +211,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 15,
+                "number": 7,
                 "name": "",
                 "startTime": "2026-12-29T02:00:00-05:00",
                 "endTime": "2026-12-29T03:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 41,
+                "temperature": 39,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -454,12 +238,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 16,
+                "number": 8,
                 "name": "",
                 "startTime": "2026-12-29T03:00:00-05:00",
                 "endTime": "2026-12-29T04:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 41,
+                "temperature": 39,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -481,7 +265,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 17,
+                "number": 9,
                 "name": "",
                 "startTime": "2026-12-29T04:00:00-05:00",
                 "endTime": "2026-12-29T05:00:00-05:00",
@@ -499,7 +283,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 96
                 },
                 "windSpeed": "1 mph",
                 "windDirection": "W",
@@ -508,7 +292,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 18,
+                "number": 10,
                 "name": "",
                 "startTime": "2026-12-29T05:00:00-05:00",
                 "endTime": "2026-12-29T06:00:00-05:00",
@@ -522,7 +306,7 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 3.888888888888889
+                    "value": 3.3333333333333335
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
@@ -535,10 +319,37 @@
                 "detailedForecast": ""
             },
             {
-                "number": 19,
+                "number": 11,
                 "name": "",
                 "startTime": "2026-12-29T06:00:00-05:00",
                 "endTime": "2026-12-29T07:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 38,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 0
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 2.7777777777777777
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 96
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "W",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 12,
+                "name": "",
+                "startTime": "2026-12-29T07:00:00-05:00",
+                "endTime": "2026-12-29T08:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 37,
                 "temperatureUnit": "F",
@@ -556,40 +367,13 @@
                     "value": 100
                 },
                 "windSpeed": "2 mph",
-                "windDirection": "W",
+                "windDirection": "NW",
                 "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
                 "shortForecast": "Patchy Frost",
                 "detailedForecast": ""
             },
             {
-                "number": 20,
-                "name": "",
-                "startTime": "2026-12-29T07:00:00-05:00",
-                "endTime": "2026-12-29T08:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 38,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 2.7777777777777777
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 100
-                },
-                "windSpeed": "2 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 21,
+                "number": 13,
                 "name": "",
                 "startTime": "2026-12-29T08:00:00-05:00",
                 "endTime": "2026-12-29T09:00:00-05:00",
@@ -616,12 +400,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 22,
+                "number": 14,
                 "name": "",
                 "startTime": "2026-12-29T09:00:00-05:00",
                 "endTime": "2026-12-29T10:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 43,
+                "temperature": 44,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -634,7 +418,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 96
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NW",
@@ -643,7 +427,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 23,
+                "number": 15,
                 "name": "",
                 "startTime": "2026-12-29T10:00:00-05:00",
                 "endTime": "2026-12-29T11:00:00-05:00",
@@ -661,7 +445,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 86
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "W",
@@ -670,7 +454,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 24,
+                "number": 16,
                 "name": "",
                 "startTime": "2026-12-29T11:00:00-05:00",
                 "endTime": "2026-12-29T12:00:00-05:00",
@@ -697,7 +481,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 25,
+                "number": 17,
                 "name": "",
                 "startTime": "2026-12-29T12:00:00-05:00",
                 "endTime": "2026-12-29T13:00:00-05:00",
@@ -715,7 +499,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 55
+                    "value": 64
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "W",
@@ -724,7 +508,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 26,
+                "number": 18,
                 "name": "",
                 "startTime": "2026-12-29T13:00:00-05:00",
                 "endTime": "2026-12-29T14:00:00-05:00",
@@ -742,7 +526,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 47
+                    "value": 59
                 },
                 "windSpeed": "10 mph",
                 "windDirection": "W",
@@ -751,7 +535,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 27,
+                "number": 19,
                 "name": "",
                 "startTime": "2026-12-29T14:00:00-05:00",
                 "endTime": "2026-12-29T15:00:00-05:00",
@@ -769,7 +553,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 46
+                    "value": 55
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "W",
@@ -778,7 +562,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 28,
+                "number": 20,
                 "name": "",
                 "startTime": "2026-12-29T15:00:00-05:00",
                 "endTime": "2026-12-29T16:00:00-05:00",
@@ -796,7 +580,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 43
+                    "value": 55
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "W",
@@ -805,7 +589,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 29,
+                "number": 21,
                 "name": "",
                 "startTime": "2026-12-29T16:00:00-05:00",
                 "endTime": "2026-12-29T17:00:00-05:00",
@@ -823,7 +607,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 42
+                    "value": 53
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "NW",
@@ -832,7 +616,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 30,
+                "number": 22,
                 "name": "",
                 "startTime": "2026-12-29T17:00:00-05:00",
                 "endTime": "2026-12-29T18:00:00-05:00",
@@ -850,7 +634,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 47
+                    "value": 57
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "NW",
@@ -859,7 +643,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 31,
+                "number": 23,
                 "name": "",
                 "startTime": "2026-12-29T18:00:00-05:00",
                 "endTime": "2026-12-29T19:00:00-05:00",
@@ -877,7 +661,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 63
+                    "value": 68
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "NW",
@@ -886,7 +670,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 32,
+                "number": 24,
                 "name": "",
                 "startTime": "2026-12-29T19:00:00-05:00",
                 "endTime": "2026-12-29T20:00:00-05:00",
@@ -904,7 +688,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 77
+                    "value": 96
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NW",
@@ -913,7 +697,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 33,
+                "number": 25,
                 "name": "",
                 "startTime": "2026-12-29T20:00:00-05:00",
                 "endTime": "2026-12-29T21:00:00-05:00",
@@ -931,7 +715,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 80
+                    "value": 100
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NW",
@@ -940,7 +724,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 34,
+                "number": 26,
                 "name": "",
                 "startTime": "2026-12-29T21:00:00-05:00",
                 "endTime": "2026-12-29T22:00:00-05:00",
@@ -958,7 +742,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 83
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -967,7 +751,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 35,
+                "number": 27,
                 "name": "",
                 "startTime": "2026-12-29T22:00:00-05:00",
                 "endTime": "2026-12-29T23:00:00-05:00",
@@ -985,7 +769,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -994,7 +778,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 36,
+                "number": 28,
                 "name": "",
                 "startTime": "2026-12-29T23:00:00-05:00",
                 "endTime": "2026-12-30T00:00:00-05:00",
@@ -1012,7 +796,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -1021,7 +805,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 37,
+                "number": 29,
                 "name": "",
                 "startTime": "2026-12-30T00:00:00-05:00",
                 "endTime": "2026-12-30T01:00:00-05:00",
@@ -1039,7 +823,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -1048,7 +832,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 38,
+                "number": 30,
                 "name": "",
                 "startTime": "2026-12-30T01:00:00-05:00",
                 "endTime": "2026-12-30T02:00:00-05:00",
@@ -1066,7 +850,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -1075,7 +859,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 39,
+                "number": 31,
                 "name": "",
                 "startTime": "2026-12-30T02:00:00-05:00",
                 "endTime": "2026-12-30T03:00:00-05:00",
@@ -1093,7 +877,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 92
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -1102,7 +886,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 40,
+                "number": 32,
                 "name": "",
                 "startTime": "2026-12-30T03:00:00-05:00",
                 "endTime": "2026-12-30T04:00:00-05:00",
@@ -1120,7 +904,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -1129,7 +913,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 41,
+                "number": 33,
                 "name": "",
                 "startTime": "2026-12-30T04:00:00-05:00",
                 "endTime": "2026-12-30T05:00:00-05:00",
@@ -1156,7 +940,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 42,
+                "number": 34,
                 "name": "",
                 "startTime": "2026-12-30T05:00:00-05:00",
                 "endTime": "2026-12-30T06:00:00-05:00",
@@ -1183,7 +967,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 43,
+                "number": 35,
                 "name": "",
                 "startTime": "2026-12-30T06:00:00-05:00",
                 "endTime": "2026-12-30T07:00:00-05:00",
@@ -1210,7 +994,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 44,
+                "number": 36,
                 "name": "",
                 "startTime": "2026-12-30T07:00:00-05:00",
                 "endTime": "2026-12-30T08:00:00-05:00",
@@ -1237,7 +1021,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 45,
+                "number": 37,
                 "name": "",
                 "startTime": "2026-12-30T08:00:00-05:00",
                 "endTime": "2026-12-30T09:00:00-05:00",
@@ -1255,7 +1039,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 92
+                    "value": 100
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1264,7 +1048,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 46,
+                "number": 38,
                 "name": "",
                 "startTime": "2026-12-30T09:00:00-05:00",
                 "endTime": "2026-12-30T10:00:00-05:00",
@@ -1282,7 +1066,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 82
+                    "value": 92
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1291,7 +1075,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 47,
+                "number": 39,
                 "name": "",
                 "startTime": "2026-12-30T10:00:00-05:00",
                 "endTime": "2026-12-30T11:00:00-05:00",
@@ -1309,7 +1093,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 68
+                    "value": 82
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1318,7 +1102,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 48,
+                "number": 40,
                 "name": "",
                 "startTime": "2026-12-30T11:00:00-05:00",
                 "endTime": "2026-12-30T12:00:00-05:00",
@@ -1336,7 +1120,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 56
+                    "value": 71
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1345,7 +1129,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 49,
+                "number": 41,
                 "name": "",
                 "startTime": "2026-12-30T12:00:00-05:00",
                 "endTime": "2026-12-30T13:00:00-05:00",
@@ -1363,7 +1147,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 49
+                    "value": 59
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "N",
@@ -1372,7 +1156,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 50,
+                "number": 42,
                 "name": "",
                 "startTime": "2026-12-30T13:00:00-05:00",
                 "endTime": "2026-12-30T14:00:00-05:00",
@@ -1390,7 +1174,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 43
+                    "value": 52
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "N",
@@ -1399,7 +1183,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 51,
+                "number": 43,
                 "name": "",
                 "startTime": "2026-12-30T14:00:00-05:00",
                 "endTime": "2026-12-30T15:00:00-05:00",
@@ -1417,7 +1201,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 39
+                    "value": 47
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "N",
@@ -1426,7 +1210,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 52,
+                "number": 44,
                 "name": "",
                 "startTime": "2026-12-30T15:00:00-05:00",
                 "endTime": "2026-12-30T16:00:00-05:00",
@@ -1444,7 +1228,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 38
+                    "value": 45
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "N",
@@ -1453,7 +1237,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 53,
+                "number": 45,
                 "name": "",
                 "startTime": "2026-12-30T16:00:00-05:00",
                 "endTime": "2026-12-30T17:00:00-05:00",
@@ -1471,7 +1255,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 41
+                    "value": 49
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1480,7 +1264,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 54,
+                "number": 46,
                 "name": "",
                 "startTime": "2026-12-30T17:00:00-05:00",
                 "endTime": "2026-12-30T18:00:00-05:00",
@@ -1498,7 +1282,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 49
+                    "value": 59
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -1507,7 +1291,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 55,
+                "number": 47,
                 "name": "",
                 "startTime": "2026-12-30T18:00:00-05:00",
                 "endTime": "2026-12-30T19:00:00-05:00",
@@ -1525,7 +1309,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 61
+                    "value": 74
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -1534,7 +1318,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 56,
+                "number": 48,
                 "name": "",
                 "startTime": "2026-12-30T19:00:00-05:00",
                 "endTime": "2026-12-30T20:00:00-05:00",
@@ -1552,7 +1336,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 77
+                    "value": 89
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -1561,7 +1345,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 57,
+                "number": 49,
                 "name": "",
                 "startTime": "2026-12-30T20:00:00-05:00",
                 "endTime": "2026-12-30T21:00:00-05:00",
@@ -1579,7 +1363,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 96
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -1588,7 +1372,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 58,
+                "number": 50,
                 "name": "",
                 "startTime": "2026-12-30T21:00:00-05:00",
                 "endTime": "2026-12-30T22:00:00-05:00",
@@ -1606,7 +1390,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -1615,7 +1399,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 59,
+                "number": 51,
                 "name": "",
                 "startTime": "2026-12-30T22:00:00-05:00",
                 "endTime": "2026-12-30T23:00:00-05:00",
@@ -1633,7 +1417,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -1642,7 +1426,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 60,
+                "number": 52,
                 "name": "",
                 "startTime": "2026-12-30T23:00:00-05:00",
                 "endTime": "2026-12-31T00:00:00-05:00",
@@ -1660,7 +1444,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -1669,7 +1453,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 61,
+                "number": 53,
                 "name": "",
                 "startTime": "2026-12-31T00:00:00-05:00",
                 "endTime": "2026-12-31T01:00:00-05:00",
@@ -1687,7 +1471,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -1696,7 +1480,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 62,
+                "number": 54,
                 "name": "",
                 "startTime": "2026-12-31T01:00:00-05:00",
                 "endTime": "2026-12-31T02:00:00-05:00",
@@ -1714,7 +1498,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -1723,7 +1507,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 63,
+                "number": 55,
                 "name": "",
                 "startTime": "2026-12-31T02:00:00-05:00",
                 "endTime": "2026-12-31T03:00:00-05:00",
@@ -1741,7 +1525,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -1750,7 +1534,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 64,
+                "number": 56,
                 "name": "",
                 "startTime": "2026-12-31T03:00:00-05:00",
                 "endTime": "2026-12-31T04:00:00-05:00",
@@ -1768,7 +1552,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -1777,7 +1561,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 65,
+                "number": 57,
                 "name": "",
                 "startTime": "2026-12-31T04:00:00-05:00",
                 "endTime": "2026-12-31T05:00:00-05:00",
@@ -1804,7 +1588,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 66,
+                "number": 58,
                 "name": "",
                 "startTime": "2026-12-31T05:00:00-05:00",
                 "endTime": "2026-12-31T06:00:00-05:00",
@@ -1831,7 +1615,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 67,
+                "number": 59,
                 "name": "",
                 "startTime": "2026-12-31T06:00:00-05:00",
                 "endTime": "2026-12-31T07:00:00-05:00",
@@ -1858,7 +1642,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 68,
+                "number": 60,
                 "name": "",
                 "startTime": "2026-12-31T07:00:00-05:00",
                 "endTime": "2026-12-31T08:00:00-05:00",
@@ -1885,7 +1669,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 69,
+                "number": 61,
                 "name": "",
                 "startTime": "2026-12-31T08:00:00-05:00",
                 "endTime": "2026-12-31T09:00:00-05:00",
@@ -1903,7 +1687,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 96
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1912,7 +1696,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 70,
+                "number": 62,
                 "name": "",
                 "startTime": "2026-12-31T09:00:00-05:00",
                 "endTime": "2026-12-31T10:00:00-05:00",
@@ -1930,7 +1714,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 82
+                    "value": 89
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1939,7 +1723,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 71,
+                "number": 63,
                 "name": "",
                 "startTime": "2026-12-31T10:00:00-05:00",
                 "endTime": "2026-12-31T11:00:00-05:00",
@@ -1957,7 +1741,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 74
+                    "value": 83
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1966,7 +1750,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 72,
+                "number": 64,
                 "name": "",
                 "startTime": "2026-12-31T11:00:00-05:00",
                 "endTime": "2026-12-31T12:00:00-05:00",
@@ -1984,7 +1768,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 66
+                    "value": 71
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -1993,7 +1777,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 73,
+                "number": 65,
                 "name": "",
                 "startTime": "2026-12-31T12:00:00-05:00",
                 "endTime": "2026-12-31T13:00:00-05:00",
@@ -2011,7 +1795,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 59
+                    "value": 62
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "N",
@@ -2020,7 +1804,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 74,
+                "number": 66,
                 "name": "",
                 "startTime": "2026-12-31T13:00:00-05:00",
                 "endTime": "2026-12-31T14:00:00-05:00",
@@ -2038,7 +1822,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 55
+                    "value": 53
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "N",
@@ -2047,7 +1831,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 75,
+                "number": 67,
                 "name": "",
                 "startTime": "2026-12-31T14:00:00-05:00",
                 "endTime": "2026-12-31T15:00:00-05:00",
@@ -2065,7 +1849,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 51
+                    "value": 50
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "N",
@@ -2074,7 +1858,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 76,
+                "number": 68,
                 "name": "",
                 "startTime": "2026-12-31T15:00:00-05:00",
                 "endTime": "2026-12-31T16:00:00-05:00",
@@ -2101,7 +1885,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 77,
+                "number": 69,
                 "name": "",
                 "startTime": "2026-12-31T16:00:00-05:00",
                 "endTime": "2026-12-31T17:00:00-05:00",
@@ -2128,7 +1912,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 78,
+                "number": 70,
                 "name": "",
                 "startTime": "2026-12-31T17:00:00-05:00",
                 "endTime": "2026-12-31T18:00:00-05:00",
@@ -2146,7 +1930,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 57
+                    "value": 62
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -2155,7 +1939,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 79,
+                "number": 71,
                 "name": "",
                 "startTime": "2026-12-31T18:00:00-05:00",
                 "endTime": "2026-12-31T19:00:00-05:00",
@@ -2173,7 +1957,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 69
+                    "value": 80
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2182,12 +1966,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 80,
+                "number": 72,
                 "name": "",
                 "startTime": "2026-12-31T19:00:00-05:00",
                 "endTime": "2026-12-31T20:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 46,
+                "temperature": 53,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2200,7 +1984,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 80
+                    "value": 77
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2209,12 +1993,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 81,
+                "number": 73,
                 "name": "",
                 "startTime": "2026-12-31T20:00:00-05:00",
                 "endTime": "2026-12-31T21:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 44,
+                "temperature": 50,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2223,11 +2007,11 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 6.666666666666667
+                    "value": 7.222222222222222
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 83
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2236,12 +2020,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 82,
+                "number": 74,
                 "name": "",
                 "startTime": "2026-12-31T21:00:00-05:00",
                 "endTime": "2026-12-31T22:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 43,
+                "temperature": 47,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2254,7 +2038,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 86
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2263,12 +2047,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 83,
+                "number": 75,
                 "name": "",
                 "startTime": "2026-12-31T22:00:00-05:00",
                 "endTime": "2026-12-31T23:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 42,
+                "temperature": 45,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2281,7 +2065,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 89
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2290,12 +2074,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 84,
+                "number": 76,
                 "name": "",
                 "startTime": "2026-12-31T23:00:00-05:00",
                 "endTime": "2027-01-01T00:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 41,
+                "temperature": 44,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2308,7 +2092,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 89
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2317,12 +2101,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 85,
+                "number": 77,
                 "name": "",
                 "startTime": "2027-01-01T00:00:00-05:00",
                 "endTime": "2027-01-01T01:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 41,
+                "temperature": 43,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2335,7 +2119,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 93
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NE",
@@ -2344,12 +2128,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 86,
+                "number": 78,
                 "name": "",
                 "startTime": "2027-01-01T01:00:00-05:00",
                 "endTime": "2027-01-01T02:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 40,
+                "temperature": 42,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2362,7 +2146,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 93
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NE",
@@ -2371,12 +2155,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 87,
+                "number": 79,
                 "name": "",
                 "startTime": "2027-01-01T02:00:00-05:00",
                 "endTime": "2027-01-01T03:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 39,
+                "temperature": 41,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2389,7 +2173,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 93
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NE",
@@ -2398,12 +2182,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 88,
+                "number": 80,
                 "name": "",
                 "startTime": "2027-01-01T03:00:00-05:00",
                 "endTime": "2027-01-01T04:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 38,
+                "temperature": 40,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2412,11 +2196,11 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 3.3333333333333335
+                    "value": 3.888888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 96
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -2425,12 +2209,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 89,
+                "number": 81,
                 "name": "",
                 "startTime": "2027-01-01T04:00:00-05:00",
                 "endTime": "2027-01-01T05:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 38,
+                "temperature": 39,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2443,7 +2227,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 96
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -2452,12 +2236,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 90,
+                "number": 82,
                 "name": "",
                 "startTime": "2027-01-01T05:00:00-05:00",
                 "endTime": "2027-01-01T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 37,
+                "temperature": 38,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2470,7 +2254,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 96
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -2479,12 +2263,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 91,
+                "number": 83,
                 "name": "",
                 "startTime": "2027-01-01T06:00:00-05:00",
                 "endTime": "2027-01-01T07:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 36,
+                "temperature": 37,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2497,7 +2281,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 96
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -2506,12 +2290,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 92,
+                "number": 84,
                 "name": "",
                 "startTime": "2027-01-01T07:00:00-05:00",
                 "endTime": "2027-01-01T08:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 37,
+                "temperature": 38,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2524,7 +2308,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 96
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -2533,7 +2317,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 93,
+                "number": 85,
                 "name": "",
                 "startTime": "2027-01-01T08:00:00-05:00",
                 "endTime": "2027-01-01T09:00:00-05:00",
@@ -2560,7 +2344,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 94,
+                "number": 86,
                 "name": "",
                 "startTime": "2027-01-01T09:00:00-05:00",
                 "endTime": "2027-01-01T10:00:00-05:00",
@@ -2578,7 +2362,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 93
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2587,7 +2371,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 95,
+                "number": 87,
                 "name": "",
                 "startTime": "2027-01-01T10:00:00-05:00",
                 "endTime": "2027-01-01T11:00:00-05:00",
@@ -2605,7 +2389,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 80
+                    "value": 86
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2614,12 +2398,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 96,
+                "number": 88,
                 "name": "",
                 "startTime": "2027-01-01T11:00:00-05:00",
                 "endTime": "2027-01-01T12:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 54,
+                "temperature": 55,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2632,7 +2416,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 69
+                    "value": 72
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -2641,7 +2425,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 97,
+                "number": 89,
                 "name": "",
                 "startTime": "2027-01-01T12:00:00-05:00",
                 "endTime": "2027-01-01T13:00:00-05:00",
@@ -2661,19 +2445,19 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 62
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
                 "shortForecast": "Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 98,
+                "number": 90,
                 "name": "",
                 "startTime": "2027-01-01T13:00:00-05:00",
                 "endTime": "2027-01-01T14:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 61,
+                "temperature": 62,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2688,19 +2472,19 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 54
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
                 "shortForecast": "Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 99,
+                "number": 91,
                 "name": "",
                 "startTime": "2027-01-01T14:00:00-05:00",
                 "endTime": "2027-01-01T15:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 63,
+                "temperature": 64,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2713,16 +2497,16 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 48
+                    "value": 50
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
                 "shortForecast": "Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 100,
+                "number": 92,
                 "name": "",
                 "startTime": "2027-01-01T15:00:00-05:00",
                 "endTime": "2027-01-01T16:00:00-05:00",
@@ -2740,7 +2524,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 47
+                    "value": 50
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -2749,7 +2533,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 101,
+                "number": 93,
                 "name": "",
                 "startTime": "2027-01-01T16:00:00-05:00",
                 "endTime": "2027-01-01T17:00:00-05:00",
@@ -2767,7 +2551,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 48
+                    "value": 54
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -2776,7 +2560,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 102,
+                "number": 94,
                 "name": "",
                 "startTime": "2027-01-01T17:00:00-05:00",
                 "endTime": "2027-01-01T18:00:00-05:00",
@@ -2794,7 +2578,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 54
+                    "value": 64
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -2803,12 +2587,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 103,
+                "number": 95,
                 "name": "",
                 "startTime": "2027-01-01T18:00:00-05:00",
                 "endTime": "2027-01-01T19:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 54,
+                "temperature": 53,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -2821,7 +2605,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 64
+                    "value": 80
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -2830,7 +2614,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 104,
+                "number": 96,
                 "name": "",
                 "startTime": "2027-01-01T19:00:00-05:00",
                 "endTime": "2027-01-01T20:00:00-05:00",
@@ -2848,7 +2632,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 77
+                    "value": 96
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -2857,7 +2641,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 105,
+                "number": 97,
                 "name": "",
                 "startTime": "2027-01-01T20:00:00-05:00",
                 "endTime": "2027-01-01T21:00:00-05:00",
@@ -2875,7 +2659,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -2884,7 +2668,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 106,
+                "number": 98,
                 "name": "",
                 "startTime": "2027-01-01T21:00:00-05:00",
                 "endTime": "2027-01-01T22:00:00-05:00",
@@ -2902,7 +2686,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "1 mph",
                 "windDirection": "N",
@@ -2911,7 +2695,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 107,
+                "number": 99,
                 "name": "",
                 "startTime": "2027-01-01T22:00:00-05:00",
                 "endTime": "2027-01-01T23:00:00-05:00",
@@ -2929,7 +2713,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "1 mph",
                 "windDirection": "N",
@@ -2938,7 +2722,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 108,
+                "number": 100,
                 "name": "",
                 "startTime": "2027-01-01T23:00:00-05:00",
                 "endTime": "2027-01-02T00:00:00-05:00",
@@ -2965,7 +2749,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 109,
+                "number": 101,
                 "name": "",
                 "startTime": "2027-01-02T00:00:00-05:00",
                 "endTime": "2027-01-02T01:00:00-05:00",
@@ -2987,12 +2771,12 @@
                 },
                 "windSpeed": "1 mph",
                 "windDirection": "N",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
+                "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
+                "shortForecast": "Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 110,
+                "number": 102,
                 "name": "",
                 "startTime": "2027-01-02T01:00:00-05:00",
                 "endTime": "2027-01-02T02:00:00-05:00",
@@ -3019,7 +2803,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 111,
+                "number": 103,
                 "name": "",
                 "startTime": "2027-01-02T02:00:00-05:00",
                 "endTime": "2027-01-02T03:00:00-05:00",
@@ -3046,7 +2830,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 112,
+                "number": 104,
                 "name": "",
                 "startTime": "2027-01-02T03:00:00-05:00",
                 "endTime": "2027-01-02T04:00:00-05:00",
@@ -3073,7 +2857,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 113,
+                "number": 105,
                 "name": "",
                 "startTime": "2027-01-02T04:00:00-05:00",
                 "endTime": "2027-01-02T05:00:00-05:00",
@@ -3095,17 +2879,17 @@
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
-                "shortForecast": "Clear",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 114,
+                "number": 106,
                 "name": "",
                 "startTime": "2027-01-02T05:00:00-05:00",
                 "endTime": "2027-01-02T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 41,
+                "temperature": 40,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -3127,7 +2911,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 115,
+                "number": 107,
                 "name": "",
                 "startTime": "2027-01-02T06:00:00-05:00",
                 "endTime": "2027-01-02T07:00:00-05:00",
@@ -3154,7 +2938,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 116,
+                "number": 108,
                 "name": "",
                 "startTime": "2027-01-02T07:00:00-05:00",
                 "endTime": "2027-01-02T08:00:00-05:00",
@@ -3181,7 +2965,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 117,
+                "number": 109,
                 "name": "",
                 "startTime": "2027-01-02T08:00:00-05:00",
                 "endTime": "2027-01-02T09:00:00-05:00",
@@ -3199,7 +2983,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 93
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NW",
@@ -3208,7 +2992,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 118,
+                "number": 110,
                 "name": "",
                 "startTime": "2027-01-02T09:00:00-05:00",
                 "endTime": "2027-01-02T10:00:00-05:00",
@@ -3226,7 +3010,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 89
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -3235,7 +3019,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 119,
+                "number": 111,
                 "name": "",
                 "startTime": "2027-01-02T10:00:00-05:00",
                 "endTime": "2027-01-02T11:00:00-05:00",
@@ -3253,7 +3037,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 80
+                    "value": 83
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -3262,7 +3046,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 120,
+                "number": 112,
                 "name": "",
                 "startTime": "2027-01-02T11:00:00-05:00",
                 "endTime": "2027-01-02T12:00:00-05:00",
@@ -3280,7 +3064,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 72
+                    "value": 75
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "N",
@@ -3289,7 +3073,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 121,
+                "number": 113,
                 "name": "",
                 "startTime": "2027-01-02T12:00:00-05:00",
                 "endTime": "2027-01-02T13:00:00-05:00",
@@ -3307,7 +3091,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 62
+                    "value": 67
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "NW",
@@ -3316,7 +3100,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 122,
+                "number": 114,
                 "name": "",
                 "startTime": "2027-01-02T13:00:00-05:00",
                 "endTime": "2027-01-02T14:00:00-05:00",
@@ -3334,7 +3118,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 56
+                    "value": 62
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "NW",
@@ -3343,7 +3127,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 123,
+                "number": 115,
                 "name": "",
                 "startTime": "2027-01-02T14:00:00-05:00",
                 "endTime": "2027-01-02T15:00:00-05:00",
@@ -3361,7 +3145,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 52
+                    "value": 58
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "NW",
@@ -3370,37 +3154,10 @@
                 "detailedForecast": ""
             },
             {
-                "number": 124,
+                "number": 116,
                 "name": "",
                 "startTime": "2027-01-02T15:00:00-05:00",
                 "endTime": "2027-01-02T16:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 66,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 10
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 50
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-                "shortForecast": "Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 125,
-                "name": "",
-                "startTime": "2027-01-02T16:00:00-05:00",
-                "endTime": "2027-01-02T17:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 65,
                 "temperatureUnit": "F",
@@ -3415,7 +3172,34 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 50
+                    "value": 58
+                },
+                "windSpeed": "6 mph",
+                "windDirection": "NW",
+                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+                "shortForecast": "Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 117,
+                "name": "",
+                "startTime": "2027-01-02T16:00:00-05:00",
+                "endTime": "2027-01-02T17:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 64,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 1
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 60
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "NW",
@@ -3424,12 +3208,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 126,
+                "number": 118,
                 "name": "",
                 "startTime": "2027-01-02T17:00:00-05:00",
                 "endTime": "2027-01-02T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 62,
+                "temperature": 61,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -3442,7 +3226,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 56
+                    "value": 67
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -3451,12 +3235,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 127,
+                "number": 119,
                 "name": "",
                 "startTime": "2027-01-02T18:00:00-05:00",
                 "endTime": "2027-01-02T19:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 58,
+                "temperature": 56,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -3469,7 +3253,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 67
+                    "value": 83
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "N",
@@ -3478,17 +3262,17 @@
                 "detailedForecast": ""
             },
             {
-                "number": 128,
+                "number": 120,
                 "name": "",
                 "startTime": "2027-01-02T19:00:00-05:00",
                 "endTime": "2027-01-02T20:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 55,
+                "temperature": 52,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3496,7 +3280,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 74
+                    "value": 96
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -3505,17 +3289,17 @@
                 "detailedForecast": ""
             },
             {
-                "number": 129,
+                "number": 121,
                 "name": "",
                 "startTime": "2027-01-02T20:00:00-05:00",
                 "endTime": "2027-01-02T21:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 52,
+                "temperature": 50,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3523,7 +3307,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 83
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -3532,17 +3316,17 @@
                 "detailedForecast": ""
             },
             {
-                "number": 130,
+                "number": 122,
                 "name": "",
                 "startTime": "2027-01-02T21:00:00-05:00",
                 "endTime": "2027-01-02T22:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 50,
+                "temperature": 49,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3550,7 +3334,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "N",
@@ -3559,7 +3343,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 131,
+                "number": 123,
                 "name": "",
                 "startTime": "2027-01-02T22:00:00-05:00",
                 "endTime": "2027-01-02T23:00:00-05:00",
@@ -3569,7 +3353,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3577,16 +3361,16 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 132,
+                "number": 124,
                 "name": "",
                 "startTime": "2027-01-02T23:00:00-05:00",
                 "endTime": "2027-01-03T00:00:00-05:00",
@@ -3596,7 +3380,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3604,16 +3388,16 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 133,
+                "number": 125,
                 "name": "",
                 "startTime": "2027-01-03T00:00:00-05:00",
                 "endTime": "2027-01-03T01:00:00-05:00",
@@ -3623,7 +3407,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3631,16 +3415,16 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 134,
+                "number": 126,
                 "name": "",
                 "startTime": "2027-01-03T01:00:00-05:00",
                 "endTime": "2027-01-03T02:00:00-05:00",
@@ -3658,7 +3442,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NE",
@@ -3667,12 +3451,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 135,
+                "number": 127,
                 "name": "",
                 "startTime": "2027-01-03T02:00:00-05:00",
                 "endTime": "2027-01-03T03:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 45,
+                "temperature": 44,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -3685,7 +3469,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -3694,7 +3478,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 136,
+                "number": 128,
                 "name": "",
                 "startTime": "2027-01-03T03:00:00-05:00",
                 "endTime": "2027-01-03T04:00:00-05:00",
@@ -3712,7 +3496,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
@@ -3721,7 +3505,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 137,
+                "number": 129,
                 "name": "",
                 "startTime": "2027-01-03T04:00:00-05:00",
                 "endTime": "2027-01-03T05:00:00-05:00",
@@ -3739,7 +3523,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "NE",
@@ -3748,12 +3532,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 138,
+                "number": 130,
                 "name": "",
                 "startTime": "2027-01-03T05:00:00-05:00",
                 "endTime": "2027-01-03T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 44,
+                "temperature": 43,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -3762,11 +3546,11 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 6.666666666666667
+                    "value": 6.111111111111111
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "NE",
@@ -3775,7 +3559,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 139,
+                "number": 131,
                 "name": "",
                 "startTime": "2027-01-03T06:00:00-05:00",
                 "endTime": "2027-01-03T07:00:00-05:00",
@@ -3793,7 +3577,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 96
+                    "value": 100
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "NE",
@@ -3802,7 +3586,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 140,
+                "number": 132,
                 "name": "",
                 "startTime": "2027-01-03T07:00:00-05:00",
                 "endTime": "2027-01-03T08:00:00-05:00",
@@ -3820,7 +3604,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "NE",
@@ -3829,7 +3613,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 141,
+                "number": 133,
                 "name": "",
                 "startTime": "2027-01-03T08:00:00-05:00",
                 "endTime": "2027-01-03T09:00:00-05:00",
@@ -3847,7 +3631,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 96
                 },
                 "windSpeed": "7 mph",
                 "windDirection": "NE",
@@ -3856,7 +3640,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 142,
+                "number": 134,
                 "name": "",
                 "startTime": "2027-01-03T09:00:00-05:00",
                 "endTime": "2027-01-03T10:00:00-05:00",
@@ -3874,7 +3658,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 93
                 },
                 "windSpeed": "7 mph",
                 "windDirection": "NE",
@@ -3883,7 +3667,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 143,
+                "number": 135,
                 "name": "",
                 "startTime": "2027-01-03T10:00:00-05:00",
                 "endTime": "2027-01-03T11:00:00-05:00",
@@ -3901,7 +3685,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 80
+                    "value": 86
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "NE",
@@ -3910,12 +3694,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 144,
+                "number": 136,
                 "name": "",
                 "startTime": "2027-01-03T11:00:00-05:00",
                 "endTime": "2027-01-03T12:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 58,
+                "temperature": 57,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -3928,7 +3712,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 72
+                    "value": 80
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "NE",
@@ -3937,12 +3721,39 @@
                 "detailedForecast": ""
             },
             {
-                "number": 145,
+                "number": 137,
                 "name": "",
                 "startTime": "2027-01-03T12:00:00-05:00",
                 "endTime": "2027-01-03T13:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 61,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 0
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 11.11111111111111
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 72
+                },
+                "windSpeed": "9 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 138,
+                "name": "",
+                "startTime": "2027-01-03T13:00:00-05:00",
+                "endTime": "2027-01-03T14:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 63,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -3964,34 +3775,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 146,
-                "name": "",
-                "startTime": "2027-01-03T13:00:00-05:00",
-                "endTime": "2027-01-03T14:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 63,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 11.11111111111111
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 60
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 147,
+                "number": 139,
                 "name": "",
                 "startTime": "2027-01-03T14:00:00-05:00",
                 "endTime": "2027-01-03T15:00:00-05:00",
@@ -4009,7 +3793,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 56
+                    "value": 63
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
@@ -4018,12 +3802,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 148,
+                "number": 140,
                 "name": "",
                 "startTime": "2027-01-03T15:00:00-05:00",
                 "endTime": "2027-01-03T16:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 65,
+                "temperature": 66,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -4036,7 +3820,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 56
+                    "value": 61
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
@@ -4045,7 +3829,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 149,
+                "number": 141,
                 "name": "",
                 "startTime": "2027-01-03T16:00:00-05:00",
                 "endTime": "2027-01-03T17:00:00-05:00",
@@ -4063,7 +3847,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 58
+                    "value": 63
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
@@ -4072,12 +3856,12 @@
                 "detailedForecast": ""
             },
             {
-                "number": 150,
+                "number": 142,
                 "name": "",
                 "startTime": "2027-01-03T17:00:00-05:00",
                 "endTime": "2027-01-03T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 62,
+                "temperature": 63,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -4090,7 +3874,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 62
+                    "value": 67
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
@@ -4099,7 +3883,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 151,
+                "number": 143,
                 "name": "",
                 "startTime": "2027-01-03T18:00:00-05:00",
                 "endTime": "2027-01-03T19:00:00-05:00",
@@ -4117,7 +3901,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 72
+                    "value": 80
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "NE",
@@ -4126,7 +3910,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 152,
+                "number": 144,
                 "name": "",
                 "startTime": "2027-01-03T19:00:00-05:00",
                 "endTime": "2027-01-03T20:00:00-05:00",
@@ -4144,7 +3928,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 80
+                    "value": 90
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "NE",
@@ -4153,7 +3937,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 153,
+                "number": 145,
                 "name": "",
                 "startTime": "2027-01-03T20:00:00-05:00",
                 "endTime": "2027-01-03T21:00:00-05:00",
@@ -4171,7 +3955,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 86
+                    "value": 96
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "NE",
@@ -4180,37 +3964,10 @@
                 "detailedForecast": ""
             },
             {
-                "number": 154,
+                "number": 146,
                 "name": "",
                 "startTime": "2027-01-03T21:00:00-05:00",
                 "endTime": "2027-01-03T22:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 53,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 11.11111111111111
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 86
-                },
-                "windSpeed": "7 mph",
-                "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 155,
-                "name": "",
-                "startTime": "2027-01-03T22:00:00-05:00",
-                "endTime": "2027-01-03T23:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 52,
                 "temperatureUnit": "F",
@@ -4225,7 +3982,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 89
+                    "value": 100
                 },
                 "windSpeed": "7 mph",
                 "windDirection": "NE",
@@ -4234,10 +3991,10 @@
                 "detailedForecast": ""
             },
             {
-                "number": 156,
+                "number": 147,
                 "name": "",
-                "startTime": "2027-01-03T23:00:00-05:00",
-                "endTime": "2027-01-04T00:00:00-05:00",
+                "startTime": "2027-01-03T22:00:00-05:00",
+                "endTime": "2027-01-03T23:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 51,
                 "temperatureUnit": "F",
@@ -4252,12 +4009,255 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 93
+                    "value": 100
                 },
                 "windSpeed": "7 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
                 "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 148,
+                "name": "",
+                "startTime": "2027-01-03T23:00:00-05:00",
+                "endTime": "2027-01-04T00:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 1
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 149,
+                "name": "",
+                "startTime": "2027-01-04T00:00:00-05:00",
+                "endTime": "2027-01-04T01:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 1
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 150,
+                "name": "",
+                "startTime": "2027-01-04T01:00:00-05:00",
+                "endTime": "2027-01-04T02:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 3
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 151,
+                "name": "",
+                "startTime": "2027-01-04T02:00:00-05:00",
+                "endTime": "2027-01-04T03:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 3
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 152,
+                "name": "",
+                "startTime": "2027-01-04T03:00:00-05:00",
+                "endTime": "2027-01-04T04:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 3
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 153,
+                "name": "",
+                "startTime": "2027-01-04T04:00:00-05:00",
+                "endTime": "2027-01-04T05:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 3
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 154,
+                "name": "",
+                "startTime": "2027-01-04T05:00:00-05:00",
+                "endTime": "2027-01-04T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 3
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 155,
+                "name": "",
+                "startTime": "2027-01-04T06:00:00-05:00",
+                "endTime": "2027-01-04T07:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 3
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "8 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 156,
+                "name": "",
+                "startTime": "2027-01-04T07:00:00-05:00",
+                "endTime": "2027-01-04T08:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 51,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 5
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 10.555555555555555
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "8 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
                 "detailedForecast": ""
             }
         ]
