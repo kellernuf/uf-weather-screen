@@ -40,9 +40,9 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "BaselineForecastGenerator",
-        "generatedAt": "2026-12-29T01:08:43+00:00",
-        "updateTime": "2026-12-28T23:51:36+00:00",
-        "validTimes": "2026-12-28T17:00:00+00:00/P7DT8H",
+        "generatedAt": "2026-12-29T08:15:37+00:00",
+        "updateTime": "2026-12-29T06:21:30+00:00",
+        "validTimes": "2026-12-29T00:00:00+00:00/P8DT1H",
         "elevation": {
             "unitCode": "wmoUnit:m",
             "value": 29.8704
@@ -50,22 +50,22 @@
         "periods": [
             {
                 "number": 1,
-                "name": "Tonight",
-                "startTime": "2026-12-28T20:00:00-05:00",
+                "name": "Overnight",
+                "startTime": "2026-12-29T03:00:00-05:00",
                 "endTime": "2026-12-29T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 37,
+                "temperature": 36,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "2 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear. Low around 37, with temperatures rising to around 38 overnight. West wind around 2 mph."
+                "windSpeed": "1 mph",
+                "windDirection": "NW",
+                "icon": "https://api.weather.gov/icons/land/night/fog?size=medium",
+                "shortForecast": "Widespread Frost",
+                "detailedForecast": "Widespread frost and patchy fog. Partly cloudy. Low around 36, with temperatures rising to around 37 overnight. Northwest wind around 1 mph."
             },
             {
                 "number": 2,
@@ -73,18 +73,18 @@
                 "startTime": "2026-12-29T06:00:00-05:00",
                 "endTime": "2026-12-29T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 57,
+                "temperature": 58,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "2 to 10 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-                "shortForecast": "Patchy Frost then Sunny",
-                "detailedForecast": "Patchy frost between 7am and 8am. Sunny. High near 57, with temperatures falling to around 55 in the afternoon. Northwest wind 2 to 10 mph, with gusts as high as 17 mph."
+                "windSpeed": "1 to 10 mph",
+                "windDirection": "W",
+                "icon": "https://api.weather.gov/icons/land/day/fog/few?size=medium",
+                "shortForecast": "Widespread Frost then Sunny",
+                "detailedForecast": "Widespread frost and patchy fog before 9am. Sunny. High near 58, with temperatures falling to around 55 in the afternoon. West wind 1 to 10 mph, with gusts as high as 20 mph."
             },
             {
                 "number": 3,
@@ -92,18 +92,18 @@
                 "startTime": "2026-12-29T18:00:00-05:00",
                 "endTime": "2026-12-30T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 35,
+                "temperature": 34,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "5 mph",
+                "windSpeed": "1 to 6 mph",
                 "windDirection": "NW",
                 "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear then Patchy Frost",
-                "detailedForecast": "Patchy frost after 4am. Mostly clear. Low around 35, with temperatures rising to around 36 overnight. Northwest wind around 5 mph."
+                "shortForecast": "Mostly Clear then Areas Of Frost",
+                "detailedForecast": "Areas of frost after 1am. Mostly clear, with a low around 34. Northwest wind 1 to 6 mph."
             },
             {
                 "number": 4,
@@ -111,18 +111,18 @@
                 "startTime": "2026-12-30T06:00:00-05:00",
                 "endTime": "2026-12-30T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 57,
+                "temperature": 56,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "3 to 7 mph",
                 "windDirection": "N",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-                "shortForecast": "Patchy Frost then Mostly Sunny",
-                "detailedForecast": "Patchy frost before 8am. Mostly sunny. High near 57, with temperatures falling to around 53 in the afternoon. North wind around 6 mph."
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+                "shortForecast": "Areas Of Frost then Partly Sunny",
+                "detailedForecast": "Areas of frost before 9am. Partly sunny. High near 56, with temperatures falling to around 54 in the afternoon. North wind 3 to 7 mph."
             },
             {
                 "number": 5,
@@ -130,18 +130,18 @@
                 "startTime": "2026-12-30T18:00:00-05:00",
                 "endTime": "2026-12-31T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 35,
+                "temperature": 34,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear. Low around 35, with temperatures rising to around 36 overnight. North wind around 3 mph."
+                "shortForecast": "Widespread Frost",
+                "detailedForecast": "Widespread frost after 10pm. Mostly clear, with a low around 34. North wind around 5 mph."
             },
             {
                 "number": 6,
@@ -156,11 +156,11 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "8 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 61."
+                "shortForecast": "Widespread Frost then Sunny",
+                "detailedForecast": "Widespread frost before 8am. Sunny, with a high near 61."
             },
             {
                 "number": 7,
@@ -168,18 +168,18 @@
                 "startTime": "2026-12-31T18:00:00-05:00",
                 "endTime": "2027-01-01T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 37,
+                "temperature": 36,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "6 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
-                "shortForecast": "Clear",
-                "detailedForecast": "Clear, with a low around 37."
+                "shortForecast": "Clear then Patchy Frost",
+                "detailedForecast": "Patchy frost after 1am. Clear, with a low around 36."
             },
             {
                 "number": 8,
@@ -187,7 +187,7 @@
                 "startTime": "2027-01-01T06:00:00-05:00",
                 "endTime": "2027-01-01T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 64,
+                "temperature": 65,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -197,8 +197,8 @@
                 "windSpeed": "5 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 64."
+                "shortForecast": "Patchy Frost then Sunny",
+                "detailedForecast": "Patchy frost before 8am. Sunny, with a high near 65."
             },
             {
                 "number": 9,
@@ -206,18 +206,18 @@
                 "startTime": "2027-01-01T18:00:00-05:00",
                 "endTime": "2027-01-02T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 40,
+                "temperature": 38,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "0 to 3 mph",
                 "windDirection": "N",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 40."
+                "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 38."
             },
             {
                 "number": 10,
@@ -225,18 +225,18 @@
                 "startTime": "2027-01-02T06:00:00-05:00",
                 "endTime": "2027-01-02T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 65,
+                "temperature": 67,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 1
                 },
-                "windSpeed": "2 to 6 mph",
+                "windSpeed": "1 to 5 mph",
                 "windDirection": "NW",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 65."
+                "detailedForecast": "Sunny, with a high near 67."
             },
             {
                 "number": 11,
@@ -244,18 +244,18 @@
                 "startTime": "2027-01-02T18:00:00-05:00",
                 "endTime": "2027-01-03T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 43,
+                "temperature": 44,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 4
                 },
-                "windSpeed": "5 mph",
+                "windSpeed": "1 to 5 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
                 "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 43."
+                "detailedForecast": "Mostly clear, with a low around 44."
             },
             {
                 "number": 12,
@@ -263,18 +263,18 @@
                 "startTime": "2027-01-03T06:00:00-05:00",
                 "endTime": "2027-01-03T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 66,
+                "temperature": 67,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "6 to 9 mph",
+                "windSpeed": "5 to 10 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
                 "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 66."
+                "detailedForecast": "Mostly sunny, with a high near 67."
             },
             {
                 "number": 13,
@@ -282,18 +282,18 @@
                 "startTime": "2027-01-03T18:00:00-05:00",
                 "endTime": "2027-01-04T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 49,
+                "temperature": 50,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 3
+                    "value": 2
                 },
-                "windSpeed": "8 mph",
+                "windSpeed": "9 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
                 "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 49."
+                "detailedForecast": "Partly cloudy, with a low around 50."
             },
             {
                 "number": 14,
@@ -306,13 +306,13 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 13
+                    "value": 21
                 },
-                "windSpeed": "8 to 13 mph",
+                "windSpeed": "9 to 13 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-                "shortForecast": "Partly Sunny",
-                "detailedForecast": "Partly sunny, with a high near 70."
+                "icon": "https://api.weather.gov/icons/land/day/bkn/rain_showers,20?size=medium",
+                "shortForecast": "Partly Sunny then Slight Chance Rain Showers",
+                "detailedForecast": "A slight chance of rain showers after 1pm. Partly sunny, with a high near 70."
             }
         ]
     }
