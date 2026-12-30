@@ -10,19 +10,20 @@
     "type": "FeatureCollection",
     "features": [
         {
-            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.001.2",
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43b0e166fbe75d21d2647148956a93b478515394.003.1",
             "type": "Feature",
             "geometry": null,
             "properties": {
-                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.001.2",
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43b0e166fbe75d21d2647148956a93b478515394.003.1",
                 "@type": "wx:Alert",
-                "id": "urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.001.2",
-                "areaDesc": "Bradford; Eastern Alachua; Western Clay; Western Alachua; Western Duval",
+                "id": "urn:oid:2.49.0.1.840.0.43b0e166fbe75d21d2647148956a93b478515394.003.1",
+                "areaDesc": "Bradford; Eastern Alachua; Western Clay; Western Alachua; Western Putnam; Western Duval",
                 "geocode": {
                     "SAME": [
                         "012007",
                         "012001",
                         "012019",
+                        "012107",
                         "012031"
                     ],
                     "UGC": [
@@ -30,6 +31,7 @@
                         "FLZ136",
                         "FLZ232",
                         "FLZ236",
+                        "FLZ237",
                         "FLZ425"
                     ]
                 },
@@ -38,110 +40,30 @@
                     "https://api.weather.gov/zones/forecast/FLZ136",
                     "https://api.weather.gov/zones/forecast/FLZ232",
                     "https://api.weather.gov/zones/forecast/FLZ236",
+                    "https://api.weather.gov/zones/forecast/FLZ237",
                     "https://api.weather.gov/zones/forecast/FLZ425"
                 ],
                 "references": [
                     {
-                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ddbfd21dc0a24a8451ba68705c0064c86cc51a65.001.2",
-                        "identifier": "urn:oid:2.49.0.1.840.0.ddbfd21dc0a24a8451ba68705c0064c86cc51a65.001.2",
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d34e2aa977f6297f63d7836eab76d881dbea0033.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.d34e2aa977f6297f63d7836eab76d881dbea0033.001.1",
                         "sender": "w-nws.webmaster@noaa.gov",
-                        "sent": "2026-12-29T10:46:00-05:00"
+                        "sent": "2026-12-30T09:31:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd17f9780cdad8400e06d1b198ead60ded5b5c48.004.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.fd17f9780cdad8400e06d1b198ead60ded5b5c48.004.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-30T11:37:00-05:00"
                     }
                 ],
-                "sent": "2026-12-30T00:54:00-05:00",
-                "effective": "2026-12-30T00:54:00-05:00",
-                "onset": "2026-12-30T02:00:00-05:00",
-                "expires": "2026-12-30T09:00:00-05:00",
-                "ends": "2026-12-30T09:00:00-05:00",
-                "status": "Actual",
-                "messageType": "Update",
-                "category": "Met",
-                "severity": "Severe",
-                "certainty": "Likely",
-                "urgency": "Expected",
-                "event": "Freeze Warning",
-                "sender": "w-nws.webmaster@noaa.gov",
-                "senderName": "NWS Jacksonville FL",
-                "headline": "Freeze Warning issued December 30 at 12:54AM EST until December 30 at 9:00AM EST by NWS Jacksonville FL",
-                "description": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as\n32 expected. For the Frost Advisory, temperatures as low as 33 will\nresult in frost formation.\n\n* WHERE...Western Clay, Western Duval, Bradford, Eastern Alachua, and\nWestern Alachua Counties.\n\n* WHEN...For the Freeze Warning, until 9 AM EST this morning. For the\nFrost Advisory, from 1 AM to 8 AM EST Thursday.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.\nFrost could harm sensitive outdoor vegetation. Sensitive outdoor\nplants may be killed if left uncovered.",
-                "instruction": "Take steps now to protect tender plants from the cold.",
-                "response": "Execute",
-                "note": null,
-                "parameters": {
-                    "AWIPSidentifier": [
-                        "NPWJAX"
-                    ],
-                    "WMOidentifier": [
-                        "WWUS72 KJAX 300554"
-                    ],
-                    "NWSheadline": [
-                        "FROST ADVISORY IN EFFECT FROM 1 AM TO 8 AM EST THURSDAY... ...FREEZE WARNING REMAINS IN EFFECT UNTIL 9 AM EST THIS MORNING"
-                    ],
-                    "BLOCKCHANNEL": [
-                        "EAS",
-                        "NWEM",
-                        "CMAS"
-                    ],
-                    "VTEC": [
-                        "/O.CON.KJAX.FZ.W.0028.261230T0700Z-261230T1400Z/"
-                    ],
-                    "eventEndingTime": [
-                        "2026-12-30T09:00:00-05:00"
-                    ]
-                },
-                "scope": "Public",
-                "code": "IPAWSv1.0",
-                "language": "en-US",
-                "web": "http://www.weather.gov",
-                "eventCode": {
-                    "SAME": [
-                        "NWS"
-                    ],
-                    "NationalWeatherService": [
-                        "FZW"
-                    ]
-                }
-            }
-        },
-        {
-            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.001.1",
-            "type": "Feature",
-            "geometry": null,
-            "properties": {
-                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.001.1",
-                "@type": "wx:Alert",
-                "id": "urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.001.1",
-                "areaDesc": "Bradford; Eastern Alachua; Western Clay; Western Alachua; Western Duval",
-                "geocode": {
-                    "SAME": [
-                        "012007",
-                        "012001",
-                        "012019",
-                        "012031"
-                    ],
-                    "UGC": [
-                        "FLZ031",
-                        "FLZ136",
-                        "FLZ232",
-                        "FLZ236",
-                        "FLZ425"
-                    ]
-                },
-                "affectedZones": [
-                    "https://api.weather.gov/zones/forecast/FLZ031",
-                    "https://api.weather.gov/zones/forecast/FLZ136",
-                    "https://api.weather.gov/zones/forecast/FLZ232",
-                    "https://api.weather.gov/zones/forecast/FLZ236",
-                    "https://api.weather.gov/zones/forecast/FLZ425"
-                ],
-                "references": [],
-                "sent": "2026-12-30T00:54:00-05:00",
-                "effective": "2026-12-30T00:54:00-05:00",
+                "sent": "2026-12-30T11:40:00-05:00",
+                "effective": "2026-12-30T11:40:00-05:00",
                 "onset": "2026-12-31T01:00:00-05:00",
-                "expires": "2026-12-30T09:00:00-05:00",
+                "expires": "2026-12-30T19:45:00-05:00",
                 "ends": "2026-12-31T08:00:00-05:00",
                 "status": "Actual",
-                "messageType": "Alert",
+                "messageType": "Update",
                 "category": "Met",
                 "severity": "Minor",
                 "certainty": "Likely",
@@ -149,8 +71,8 @@
                 "event": "Frost Advisory",
                 "sender": "w-nws.webmaster@noaa.gov",
                 "senderName": "NWS Jacksonville FL",
-                "headline": "Frost Advisory issued December 30 at 12:54AM EST until December 31 at 8:00AM EST by NWS Jacksonville FL",
-                "description": "* WHAT...For the Freeze Warning, sub-freezing temperatures as low as\n32 expected. For the Frost Advisory, temperatures as low as 33 will\nresult in frost formation.\n\n* WHERE...Western Clay, Western Duval, Bradford, Eastern Alachua, and\nWestern Alachua Counties.\n\n* WHEN...For the Freeze Warning, until 9 AM EST this morning. For the\nFrost Advisory, from 1 AM to 8 AM EST Thursday.\n\n* IMPACTS...Appropriate action should be taken to ensure tender\nvegetation and outdoor pets have adequate protection from the cold\ntemperatures. Young children, the elderly and the homeless are\nespecially vulnerable to the cold. Take measures to protect them.\nFrost could harm sensitive outdoor vegetation. Sensitive outdoor\nplants may be killed if left uncovered.",
+                "headline": "Frost Advisory issued December 30 at 11:40AM EST until December 31 at 8:00AM EST by NWS Jacksonville FL",
+                "description": "* WHAT...Temperatures as low as 33 will result in frost formation.\n\n* WHERE...Western Clay, Western Duval, Western Putnam, Bradford,\nEastern Alachua, and Western Alachua Counties.\n\n* WHEN...From 1 AM to 8 AM EST Thursday.\n\n* IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive\noutdoor plants may be killed if left uncovered.",
                 "instruction": "Take steps now to protect tender plants from the cold.",
                 "response": "Prepare",
                 "note": null,
@@ -159,10 +81,10 @@
                         "NPWJAX"
                     ],
                     "WMOidentifier": [
-                        "WWUS72 KJAX 300554"
+                        "WWUS72 KJAX 301640"
                     ],
                     "NWSheadline": [
-                        "FROST ADVISORY IN EFFECT FROM 1 AM TO 8 AM EST THURSDAY... ...FREEZE WARNING REMAINS IN EFFECT UNTIL 9 AM EST THIS MORNING"
+                        "FROST ADVISORY REMAINS IN EFFECT FROM 1 AM TO 8 AM EST THURSDAY"
                     ],
                     "BLOCKCHANNEL": [
                         "EAS",
@@ -170,10 +92,13 @@
                         "CMAS"
                     ],
                     "VTEC": [
-                        "/O.NEW.KJAX.FR.Y.0019.261231T0600Z-261231T1300Z/"
+                        "/O.CON.KJAX.FR.Y.0019.261231T0600Z-261231T1300Z/"
                     ],
                     "eventEndingTime": [
                         "2026-12-31T08:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.003.1,2026-12-30T00:54:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.5064c3e18293fa038dca4028dd23f6544bd15900.001.1,2026-12-30T00:54:00-05:00"
                     ]
                 },
                 "scope": "Public",
@@ -192,5 +117,5 @@
         }
     ],
     "title": "Current watches, warnings, and advisories for 29.6436 N, 82.3549 W",
-    "updated": "2026-12-30T09:56:13+00:00"
+    "updated": "2026-12-30T17:25:50+00:00"
 }
