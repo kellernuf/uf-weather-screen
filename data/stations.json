@@ -69,10 +69,10 @@
                 "name": "Gainesville, Gainesville Regional Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS",
-                    "ASOS-HFM"
+                    "ASOS-HFM",
+                    "ASOS"
                 ],
-                "provider": "ASOS",
+                "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -456,10 +456,10 @@
                 "name": "Northeast Florida Regional Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "OTHER-MTR",
-                    "ASOS-HFM"
+                    "ASOS-HFM",
+                    "OTHER-MTR"
                 ],
-                "provider": "OTHER-MTR",
+                "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -495,10 +495,10 @@
                 "name": "Leesburg International Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS",
-                    "ASOS-HFM"
+                    "ASOS-HFM",
+                    "ASOS"
                 ],
-                "provider": "ASOS",
+                "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -611,10 +611,10 @@
                 "name": "Jacksonville International Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS",
-                    "ASOS-HFM"
+                    "ASOS-HFM",
+                    "ASOS"
                 ],
-                "provider": "ASOS",
+                "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -765,10 +765,10 @@
                 "name": "Daytona Beach International Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "ASOS",
-                    "ASOS-HFM"
+                    "ASOS-HFM",
+                    "ASOS"
                 ],
-                "provider": "ASOS",
+                "provider": "ASOS-HFM",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
@@ -1453,11 +1453,11 @@
                 "name": "Wright Army Airfield (Fort Stewart)/Midcoast Regional Airport",
                 "timeZone": "America/New_York",
                 "dataProviders": [
-                    "OTHER-MTR",
                     "NonFedAWOS",
-                    "NonFedAWOS:TG"
+                    "NonFedAWOS:TG",
+                    "OTHER-MTR"
                 ],
-                "provider": "OTHER-MTR",
+                "provider": "NonFedAWOS",
                 "subProvider": "",
                 "distance": {
                     "unitCode": "wmoUnit:m",
