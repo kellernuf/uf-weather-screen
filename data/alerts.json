@@ -10,48 +10,123 @@
     "type": "FeatureCollection",
     "features": [
         {
-            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe739373adf04b0386f33488aa2e32464f374ead.003.1",
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bcb7140857fbe23d572659c476c6f62dbc2cf34.001.1",
             "type": "Feature",
             "geometry": null,
             "properties": {
-                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe739373adf04b0386f33488aa2e32464f374ead.003.1",
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bcb7140857fbe23d572659c476c6f62dbc2cf34.001.1",
                 "@type": "wx:Alert",
-                "id": "urn:oid:2.49.0.1.840.0.fe739373adf04b0386f33488aa2e32464f374ead.003.1",
-                "areaDesc": "Bradford; Coastal Nassau; Eastern Alachua; Western Clay; Western Alachua; Coastal Glynn; Coastal Camden",
+                "id": "urn:oid:2.49.0.1.840.0.5bcb7140857fbe23d572659c476c6f62dbc2cf34.001.1",
+                "areaDesc": "Suwannee; Baker; Inland Nassau; Union; Bradford; Gilchrist; Eastern Hamilton; Coastal Nassau; Eastern Alachua; Western Hamilton; Trout River; Western Clay; Western Alachua; Northern Columbia; Southeastern Columbia; Western Duval; Southwestern Columbia; Coffee; Jeff Davis; Bacon; Appling; Wayne; Atkinson; Pierce; Brantley; Inland Glynn; Coastal Glynn; Echols; Clinch; Inland Camden; Coastal Camden; Northern Ware; Northeastern Charlton; Southern Ware; Western Charlton",
                 "geocode": {
                     "SAME": [
-                        "012007",
+                        "012121",
+                        "012003",
                         "012089",
+                        "012125",
+                        "012007",
+                        "012041",
+                        "012047",
                         "012001",
+                        "012031",
                         "012019",
+                        "012023",
+                        "013069",
+                        "013161",
+                        "013005",
+                        "013001",
+                        "013305",
+                        "013003",
+                        "013229",
+                        "013025",
                         "013127",
-                        "013039"
+                        "013101",
+                        "013065",
+                        "013039",
+                        "013299",
+                        "013049"
                     ],
                     "UGC": [
+                        "FLZ021",
+                        "FLZ023",
+                        "FLZ024",
+                        "FLZ030",
                         "FLZ031",
+                        "FLZ035",
+                        "FLZ120",
                         "FLZ124",
                         "FLZ136",
+                        "FLZ220",
+                        "FLZ225",
                         "FLZ232",
                         "FLZ236",
+                        "FLZ322",
+                        "FLZ422",
+                        "FLZ425",
+                        "FLZ522",
+                        "GAZ132",
+                        "GAZ133",
+                        "GAZ134",
+                        "GAZ135",
+                        "GAZ136",
+                        "GAZ149",
+                        "GAZ151",
+                        "GAZ152",
+                        "GAZ153",
                         "GAZ154",
-                        "GAZ166"
+                        "GAZ162",
+                        "GAZ163",
+                        "GAZ165",
+                        "GAZ166",
+                        "GAZ250",
+                        "GAZ264",
+                        "GAZ350",
+                        "GAZ364"
                     ]
                 },
                 "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/FLZ021",
+                    "https://api.weather.gov/zones/forecast/FLZ023",
+                    "https://api.weather.gov/zones/forecast/FLZ024",
+                    "https://api.weather.gov/zones/forecast/FLZ030",
                     "https://api.weather.gov/zones/forecast/FLZ031",
+                    "https://api.weather.gov/zones/forecast/FLZ035",
+                    "https://api.weather.gov/zones/forecast/FLZ120",
                     "https://api.weather.gov/zones/forecast/FLZ124",
                     "https://api.weather.gov/zones/forecast/FLZ136",
+                    "https://api.weather.gov/zones/forecast/FLZ220",
+                    "https://api.weather.gov/zones/forecast/FLZ225",
                     "https://api.weather.gov/zones/forecast/FLZ232",
                     "https://api.weather.gov/zones/forecast/FLZ236",
+                    "https://api.weather.gov/zones/forecast/FLZ322",
+                    "https://api.weather.gov/zones/forecast/FLZ422",
+                    "https://api.weather.gov/zones/forecast/FLZ425",
+                    "https://api.weather.gov/zones/forecast/FLZ522",
+                    "https://api.weather.gov/zones/forecast/GAZ132",
+                    "https://api.weather.gov/zones/forecast/GAZ133",
+                    "https://api.weather.gov/zones/forecast/GAZ134",
+                    "https://api.weather.gov/zones/forecast/GAZ135",
+                    "https://api.weather.gov/zones/forecast/GAZ136",
+                    "https://api.weather.gov/zones/forecast/GAZ149",
+                    "https://api.weather.gov/zones/forecast/GAZ151",
+                    "https://api.weather.gov/zones/forecast/GAZ152",
+                    "https://api.weather.gov/zones/forecast/GAZ153",
                     "https://api.weather.gov/zones/forecast/GAZ154",
-                    "https://api.weather.gov/zones/forecast/GAZ166"
+                    "https://api.weather.gov/zones/forecast/GAZ162",
+                    "https://api.weather.gov/zones/forecast/GAZ163",
+                    "https://api.weather.gov/zones/forecast/GAZ165",
+                    "https://api.weather.gov/zones/forecast/GAZ166",
+                    "https://api.weather.gov/zones/forecast/GAZ250",
+                    "https://api.weather.gov/zones/forecast/GAZ264",
+                    "https://api.weather.gov/zones/forecast/GAZ350",
+                    "https://api.weather.gov/zones/forecast/GAZ364"
                 ],
                 "references": [],
-                "sent": "2026-12-31T10:54:00-05:00",
-                "effective": "2026-12-31T10:54:00-05:00",
-                "onset": "2027-01-01T04:00:00-05:00",
-                "expires": "2027-01-01T08:00:00-05:00",
-                "ends": "2027-01-01T08:00:00-05:00",
+                "sent": "2027-01-01T12:50:00-05:00",
+                "effective": "2027-01-01T12:50:00-05:00",
+                "onset": "2027-01-02T01:00:00-05:00",
+                "expires": "2027-01-02T09:00:00-05:00",
+                "ends": "2027-01-02T09:00:00-05:00",
                 "status": "Actual",
                 "messageType": "Alert",
                 "category": "Met",
@@ -61,8 +136,8 @@
                 "event": "Frost Advisory",
                 "sender": "w-nws.webmaster@noaa.gov",
                 "senderName": "NWS Jacksonville FL",
-                "headline": "Frost Advisory issued December 31 at 10:54AM EST until January 1 at 8:00AM EST by NWS Jacksonville FL",
-                "description": "* WHAT...Temperatures as low as 33 will result in frost formation.\n\n* WHERE...In Florida, Coastal Nassau, Western Clay, Bradford, Eastern\nAlachua, and Western Alachua Counties. In Georgia, Coastal Camden\nand Coastal Glynn Counties.\n\n* WHEN...From 4 AM to 8 AM EST Friday.\n\n* IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive\noutdoor plants may be killed if left uncovered.",
+                "headline": "Frost Advisory issued January 1 at 12:50PM EST until January 2 at 9:00AM EST by NWS Jacksonville FL",
+                "description": "* WHAT...Temperatures as low as 33 will result in frost formation.\n\n* WHERE...Portions of northeast and northern Florida and southeast\nGeorgia.\n\n* WHEN...From 1 AM to 9 AM EST Saturday.\n\n* IMPACTS...Frost could harm sensitive outdoor vegetation. Sensitive\noutdoor plants may be killed if left uncovered.",
                 "instruction": "Take steps now to protect tender plants from the cold.",
                 "response": "Prepare",
                 "note": null,
@@ -71,10 +146,10 @@
                         "NPWJAX"
                     ],
                     "WMOidentifier": [
-                        "WWUS72 KJAX 311554"
+                        "WWUS72 KJAX 011750"
                     ],
                     "NWSheadline": [
-                        "FROST ADVISORY IN EFFECT FROM 4 AM TO 8 AM EST FRIDAY"
+                        "FROST ADVISORY IN EFFECT FROM 1 AM TO 9 AM EST SATURDAY"
                     ],
                     "BLOCKCHANNEL": [
                         "EAS",
@@ -82,10 +157,10 @@
                         "CMAS"
                     ],
                     "VTEC": [
-                        "/O.NEW.KJAX.FR.Y.0020.270101T0900Z-270101T1300Z/"
+                        "/O.NEW.KJAX.FR.Y.0001.270102T0600Z-270102T1400Z/"
                     ],
                     "eventEndingTime": [
-                        "2027-01-01T08:00:00-05:00"
+                        "2027-01-02T09:00:00-05:00"
                     ]
                 },
                 "scope": "Public",
@@ -104,5 +179,5 @@
         }
     ],
     "title": "Current watches, warnings, and advisories for 29.6436 N, 82.3549 W",
-    "updated": "2027-01-01T12:12:13+00:00"
+    "updated": "2027-01-01T19:52:23+00:00"
 }
